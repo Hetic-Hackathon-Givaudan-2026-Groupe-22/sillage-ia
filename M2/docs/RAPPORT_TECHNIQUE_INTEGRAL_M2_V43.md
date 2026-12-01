@@ -1,5 +1,8 @@
 # SILLAGE — Module M2, dossier technique intégral V4.3
 
+> **Clarification méthodologique — version corrigée du 1er décembre 2026.** M2 V4.3 **a été entraîné à partir des 94 concepts GT150 réels** pour son classificateur K-Means $K=2$. Des **données synthétiques ont été ajoutées intentionnellement** pour superviser le détecteur distinct d'incertitude, notamment 32 cas d'émergence récente à futurs plausibles opposés. Les **23 TEST réels ont bien été audités** (8 sorties exploitables) et 30 labels historiques réels examinés (29/30 accords), mais **la métrique 95,83 % est issue du test synthétique réservé sur 120 cas**. L'accuracy du TEST réel ne peut être quantifiée sans nouveaux labels indépendants. La version académique canonique, prête pour soumission, est `RAPPORT_TECHNIQUE_INTEGRAL_M2_V43.tex` / `.pdf`.
+
+
 **Version de référence : M2 V4.3 · Gel et évaluation finale du 1er décembre 2026**  
 **Statut : GO pour intégration expérimentale M2 → M3 ; validation commerciale indépendante NON acquise**  
 **Périmètre : classification rétrospective buzz / tendance durable, contrôle qualité, incertitude et transmission vers M3, FastAPI et RAG.**
@@ -289,7 +292,7 @@ Les courbes détaillées par marché sont jointes dans `figures/courbe_erreur_*.
 Extraire la release Git dans un **nouveau dossier** du dépôt, ne pas écraser le répertoire historique `~/Projects/Givaudan/SILLAGE_M2_V4`. Depuis le répertoire racine de la nouvelle release :
 
 ```bash
-cd ~/Projects/Givaudan/sillage-ml/m2_final_v43
+cd ~/Projects/Givaudan/sillage-ia/M2
 py -3.12 -m pip install -r SILLAGE_M2_V4/requirements.txt
 py -3.12 SILLAGE_M2_V4/tests/test_smoke.py
 py -3.12 SILLAGE_M2_V4/v43/tests/test_v43_sanity.py
@@ -302,7 +305,7 @@ Les tests de fumée utilisent des valeurs fictives, ne constituent ni un entraî
 Si les fichiers existent déjà dans `~/Projects/Givaudan/SILLAGE_M2_V4/` :
 
 ```bash
-cd ~/Projects/Givaudan/sillage-ml/m2_final_v43
+cd ~/Projects/Givaudan/sillage-ia/M2
 py -3.12 tools/collecter_artefacts_locaux.py inspect \
   --source ~/Projects/Givaudan/SILLAGE_M2_V4
 
@@ -432,7 +435,7 @@ Règles **RAG** : distinguer « observé » / « classifié » / « prédit », 
 
 ### 14.1 Publier
 
-Dans un **nouveau sous-dossier** (`sillage-ml/m2_final_v43/`) :
+Dans le sous-dossier Git **`sillage-ia/M2/`** :
 
 - Toutes les sources Python nécessaires aux versions V4 et V4.3, ainsi que l'historique expérimental V3.x.
 - Scripts de vérification, générateur synthétique, tests de fumée, politique QA, contrat M3/FastAPI/RAG.
@@ -449,7 +452,7 @@ Dans un **nouveau sous-dossier** (`sillage-ml/m2_final_v43/`) :
 ### 14.3 Contrôles de publication
 
 ```bash
-cd ~/Projects/Givaudan/sillage-ml/m2_final_v43
+cd ~/Projects/Givaudan/sillage-ia/M2
 py -3.12 tools/verifier_release.py
 
 git status --short

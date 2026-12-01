@@ -1,9 +1,9 @@
 {
-  "release": "SILLAGE M2 V4.3 sillage-ia M2/ public code",
-  "n_files": 110,
+  "release": "SILLAGE M2 V4.3 sillage-ia M2/ — revision documentaire academique LaTeX 2026-12-01",
+  "n_files": 114,
   "files_sha256": {
     ".gitignore": "965f89234aadf75d6d1e946d54f53bccbe71b28bd44d1b5738a48ba429531bec",
-    "README.md": "dd909b7de79d7cc1d5ae26293a08b19cc06c388be36e9ccec8dbb418de0bb45e",
+    "README.md": "6d9625a4d93e2a5b1b946d1803f5e84628f086b88a02fe4c6f1b617da2f77743",
     "SILLAGE_M2_V4/.gitignore": "77232c0e1975ecc7562e566925cb8913d26fa28886ae5571ff903fbbae9bc744",
     "SILLAGE_M2_V4/README.md": "a5559d0ae4235655e6c585de0f1ee89c528a11fbc0a27060b7b404f6a0663709",
     "SILLAGE_M2_V4/candidats/k2_94m/README_DERNIERE_VERIFICATION.md": "332ecf223d76696ea1687365658b026422bbd48d64a5b4e001bcfffea70c85b0",
@@ -70,10 +70,13 @@
     "docs/DEPOT_SILLAGE_IA_ET_DONNEES_REELLES.md": "918b5d3a64bb0ad41f4f95adb292c0d1e9454c3309b588db3d6e37479dcd17a8",
     "docs/INVENTAIRE_AUDITE.md": "938ef1daf1946a080ca2ef46185a10a5af149544f097ae2387623850850dea9a",
     "docs/MODEL_CARD_V43.md": "753037b1eba19b32ce05db532fd720ac73e8635ebe0ccba7cc91070157644be8",
+    "docs/NOTE_CORRECTION_RAPPORT.md": "12696eeeb78a38398a95ff8ccb71a69d2a6cb091079a4066dd71e1f78d038ad8",
     "docs/PLAN_TESTS_POST_HACKATHON.md": "26bd32d922b936cf9c9e1d2453e2e3cc76aac788bc4eb2fa2a81d55063ce3699",
     "docs/RAPPORT_TECHNIQUE_INTEGRAL_M2_V43.html": "bc93c0b52334d03aa10be992457b339c48933e5eeb223052116587a20f8deb9b",
-    "docs/RAPPORT_TECHNIQUE_INTEGRAL_M2_V43.md": "722536aafe482b52bbbc338e6fc4d97dbe7de0ab997221259f90b7b9a65ba206",
-    "docs/RAPPORT_TECHNIQUE_INTEGRAL_M2_V43.pdf": "45c790083277c21ed8f60c54bfcdb0c7e0359d6ec7fd7ff1f3709af74b33e121",
+    "docs/RAPPORT_TECHNIQUE_INTEGRAL_M2_V43.md": "7a1c78380f95e31eeaf55a707486f26e6f420c2fd12487220f2ab768ac6947a4",
+    "docs/RAPPORT_TECHNIQUE_INTEGRAL_M2_V43.pdf": "ebe55a7f25af80bb301cd68788671f30907beaf9ede903cd335155d9757722c6",
+    "docs/RAPPORT_TECHNIQUE_INTEGRAL_M2_V43.tex": "78848a9a69216e5e210f84fa7c52e174f84ef1f027f5b3ca8e77333eb68b1cee",
+    "docs/README_RAPPORT_LATEX.md": "8b62f379ff136842e806e26f57e601616e36ec35bfa0401a62417a41c5d5afb8",
     "docs/REENTRAINEMENT_ET_REPRODUCTION.md": "2474b79dd2caf6312a8e59cbafbd2a81b9bcfa4df6eadc5d69415add865b259f",
     "docs/style_rapport.css": "f82ae7b8af24155754871d2e85a1606446a38f15c8873d4b1081a1e61f54acb4",
     "figures/01_matrice_confusion_120.png": "98c406770b6d7ae2c80a0dc60a465839afc9fd2c20ab1ff479d8d5c792342bff",
@@ -99,6 +102,7 @@
     "historique_codes/sillage_m2_v3_hybride_gt150.py": "7ea2eb6c34a87f2c6353e1d830fa0aec6707f42217b097f22879c9af86c9265e",
     "historique_codes/sillage_m3_cnn1d_gt150.py": "50d5920a87693ac455587aa41da8bd9c4e635fd0cab9bae19ac70220c6153f6a",
     "provenance/ORIGINE_ET_EXCLUSIONS.json": "35eeb279343d98dec448d33cb2f7264941735f0d574df4787e19e5ea02c3cdee",
+    "provenance/manifest_fichiers_publics_sha256_v43_initial.json": "788c38386c1280259424129f5ccfd32767baf30e81f28fa1588bb9fd32b9d0e9",
     "provenance/rapports_consistants_v43.json": "d0f6e0ea06f2f5bee7bfcf06807d6ef8d6ff0d3fb83d97f72eaeaf003ac30b72",
     "resultats/final_200/80_anciens_indetermines_diagnostic_NON_GT.csv": "2af0938be4a63294d19a590b0227118635e792d2646d63dbb9728e7e66c39194",
     "resultats/final_200/erreurs_binaires_120.csv": "517a0ed03fa14c3ef91135a317d1131dbbb5aa2c6a624d47f438128876a17fc1",
@@ -112,5 +116,7 @@
     "tools/creer_archive_privee.py": "8bc29c94bb60480ade8019078b6731940472a12a6330f6985194922ba6baf110",
     "tools/verifier_depot_git.py": "ac5ba0910cd955882b73653ba0eca8c92bd995552d361dc477e01a55ff00af03",
     "tools/verifier_release.py": "47acec037ec75b92df8be0734c2b9fe0a70a4bb77991a00a0c9da2fa165cc446"
-  }
+  },
+  "revision_type": "documentation_only_no_model_change",
+  "previous_manifest_sha256": "788c38386c1280259424129f5ccfd32767baf30e81f28fa1588bb9fd32b9d0e9"
 }

@@ -5,6 +5,8 @@
 
 ## Ouvrir en premier
 
+- **[Rapport académique corrigé — PDF](docs/RAPPORT_TECHNIQUE_INTEGRAL_M2_V43.pdf)** — rédaction universitaire, preuves, matrices, courbes, limites et perspectives.
+- **[Source LaTeX du rapport](docs/RAPPORT_TECHNIQUE_INTEGRAL_M2_V43.tex)** — document compilable avec XeLaTeX et `figures/`.
 - **[Rapport technique intégral V2 → V4.3](docs/RAPPORT_TECHNIQUE_INTEGRAL_M2_V43.md)** — provenance, stratégie, tests, métriques, matrices et courbes, limites, feuille de route.
 - **[Model Card V4.3](docs/MODEL_CARD_V43.md)** — modèles, contrôles qualité, usage et interdictions d'interprétation.
 - **[Réentraînement / packaging](docs/REENTRAINEMENT_ET_REPRODUCTION.md)** — étapes exactes sous Windows Git Bash.
@@ -52,7 +54,7 @@ py -3.12 SILLAGE_M2_V4/v43/run_v43.py audit-real --run-id v43_retrain_001
 
 **Réserve historique 200 : déjà consommée.** Son rejeu est une réplication technique, pas un nouveau test indépendant.
 
-## Résumé chiffré final — synthétique, pas métier
+## Résumé des évaluations — données réelles et synthétiques distinguées
 
 | Mesure | Valeur |
 |---|---:|
@@ -64,6 +66,8 @@ py -3.12 SILLAGE_M2_V4/v43/run_v43.py audit-real --run-id v43_retrain_001
 | Revues sur cas clairs | 19/120 = 15,83 % |
 | 23 vrais TEST | 8 exploitables sous réserve, **accuracy non mesurable** |
 | Rappel d'incertitude future indépendant | **non mesurable** sur cette réserve |
+
+**Clarification :** K-Means $K=2$ est entraîné sur **94 concepts GT150 réels** ; des exemples synthétiques servent à entraîner un **détecteur distinct d’incertitude**. Les 23 TEST réels ont fait l’objet d’un audit opérationnel ; la mesure 95,83 % provient du holdout **synthétique** de 120 cas, et non de ce TEST réel.
 
 **Référence antérieure V2** : disponible dans le dépôt historique `example-rag` (branche `docs/roua-data-provenance-2026-12-01`, chemin `sillage-ml/m2_classifier_v2/`). Elle n’est pas encore présente dans `sillage-ia`; voir `historique_codes/` pour les traces V3+.
 
