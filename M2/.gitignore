@@ -1,0 +1,20 @@
+# GT150 reel, sources externes, etiquettes provisoires et historique des runs
+SILLAGE_M2_V4/data/
+SILLAGE_M2_V4/models/
+SILLAGE_M2_V4/runs/
+SILLAGE_M2_V4/v41/runs/
+SILLAGE_M2_V4/v42/runs/
+SILLAGE_M2_V4/v43/runs/
+SILLAGE_M2_V4/v42/augmentation_indetermine/runs/
+SILLAGE_M2_V4/v42/augmentation_indetermine/datasets/
+SILLAGE_M2_V4/validation_synthetique/jeu_synthetique_600_v1/data/
+/data/collecte_gt150/
+/data/private_data/
+PRIVE_MODELE_V43/
+ARCHIVES_PRIVEES/
+*.joblib
+*.pkl
+__pycache__/
+*.pyc
+.venv/
+.env

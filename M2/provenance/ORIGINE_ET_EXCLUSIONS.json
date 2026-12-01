@@ -1,0 +1,32 @@
+{
+  "release_date": "2026-12-01",
+  "original_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+  "original_model_bytes_included": false,
+  "real_gt150_training_test_validation_included": false,
+  "real_gt150_source_not_included_reason": "Les données dans le container disponibles sous noms demo sont des SMOKE TESTS; les véritables partitions de la machine utilisatrice ne sont pas montées. Redistribution externe GT non autorisée implicitement.",
+  "final_reports_from_uploaded_files": {
+    "erreurs_binaires_120.csv": "517a0ed03fa14c3ef91135a317d1131dbbb5aa2c6a624d47f438128876a17fc1",
+    "matrice_confusion_120.csv": "67a7d5c9892f9f00f2cda4625a4a3684930fd41ef4b5f7aaa3083375b1ec5389",
+    "metriques_par_classe.csv": "0ab6ef2c37382ff2a70908d8351ac16062ce74ead2555d24543d9c0911ad3c59",
+    "predictions_et_labels_120_clairs.csv": "62b619dc0a4eae5ad62bd96675f5dff22c4fb0f33bf89774e63ad4c327ec33b4",
+    "rapport_FINAL_SYNTH_V43.json": "c606cd36f45c9ecafdba78980937ed1aed12bbb88a1b29c072f1b3fed0c90490",
+    "rapport_par_famille.csv": "17c7304228626079da54ce46473b971892d17a579d61948a14dd6ec9c4af26f0",
+    "80_anciens_indetermines_diagnostic_NON_GT.csv": "2af0938be4a63294d19a590b0227118635e792d2646d63dbb9728e7e66c39194"
+  },
+  "source_code_archives_available": {
+    "SILLAGE_M2_V4_PRET_A_LANCER.zip": "d1507d43ff937662a5011c64a4bb5b5d763c3bbdd5aaf11687749259df072bec",
+    "SILLAGE_M2_V4_BASE_SYNTHETIQUE_600_COMPLETE.zip": "b29f5914ef259c188dd037595867708abd0e8f7fb357d3da7015c3826d5dc380",
+    "SILLAGE_M2_V41_FIABILITE_PRET_A_TESTER.zip": "fa8e8313df226677f839312dea35c11059be813263475698ca0bb2c4cd495494",
+    "SILLAGE_M2_V42_RECIBLAGE_DOMAINE_REEL.zip": "4d98ce5cc04d4098fee211d89559fc33f37e4859314042888d1c76bc35c03539",
+    "SILLAGE_M2_V42_AJOUT_AMBIGUITES_TRAIN.zip": "18676ee34179104aedf1612e6009f0c3157764898b4cf8ea822e278249ca8f0f",
+    "SILLAGE_M2_V43_AMELIORATION_FIABILITE.zip": "ad9c2ed88cc3b066964f1649f2625c8959d4c50f4c9eb2d868b4fa02b6b4a10c",
+    "SILLAGE_M2_V43_TEST_FINAL_200_ADDON.zip": "22b898a285728ecaf9d9fea37475207b1d8554f430ff69e75f56d1014585a38e"
+  },
+  "v2_existing_repo_reference": {
+    "repo": "Hetic-Hackathon-Givaudan-2026-Groupe-22/example-rag",
+    "ref": "docs/roua-data-provenance-2026-12-01",
+    "path": "sillage-ml/m2_classifier_v2/"
+  },
+  "synthetic_data_zip_sha256": "e2df71d3c759dd4ca147873d058971f665cc137e7d843352ac8407b72b1e260a",
+  "caution": "V2 code remains in team repo; synthetic reserve already opened; no externally-verified real accuracy."
+}

@@ -1,0 +1,46 @@
+{
+  "status": "QUALITY_CHECKS_PASSED",
+  "dataset": "/mnt/data/SILLAGE_M2_V4/validation_synthetique/jeu_synthetique_600_v1",
+  "topics": 600,
+  "observations": 240828,
+  "future_reserved": 30744,
+  "splits": [
+    {
+      "split": "developpement",
+      "topics": 400,
+      "series": 1722,
+      "observations": 161868,
+      "hidden_future_rows": 20664,
+      "label_counts": {
+        "buzz": 180,
+        "tendance": 180,
+        "indetermine": 40
+      },
+      "n_zeros": 12225
+    },
+    {
+      "split": "reserve",
+      "topics": 200,
+      "series": 840,
+      "observations": 78960,
+      "hidden_future_rows": 10080,
+      "label_counts": {
+        "indetermine": 80,
+        "tendance": 60,
+        "buzz": 60
+      },
+      "n_zeros": 18392
+    }
+  ],
+  "checks": [
+    "sha256_tous_fichiers",
+    "aucun_topic_commun",
+    "94_mois_par_serie",
+    "12_mois_futurs_separes",
+    "indices_0_100",
+    "aucun_label_dans_X",
+    "aucune_donnee_reelle",
+    "coverage_pays",
+    "labels_consistants"
+  ]
+}

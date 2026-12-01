@@ -1,0 +1,35 @@
+{
+  "version": "M2_V4",
+  "status_at_installation": "UNTRAINED",
+  "input_contract_minimal": {
+    "topic_id": "str, nonempty",
+    "country_iso2": "str, ISO2 or market code excluding WORLD",
+    "period_start": "YYYY-MM-01, one row per month and country",
+    "value": "finite float in [0,100]"
+  },
+  "eligibility": {
+    "min_consecutive_months_per_market": 24,
+    "min_eligible_markets_per_concept": 1,
+    "allow_incomplete_market_series": "excluded with audit",
+    "is_synthetic_if_present": "must be false"
+  },
+  "method": {
+    "features": [
+      "med_peak_concentration", "med_recent_to_peak", "med_active_fraction",
+      "med_longest_active_run", "med_end_vs_start", "med_stability", "med_recent_vs_history",
+      "med_recent_3_vs_12", "med_early_to_late", "med_peak_age_fraction", "med_recent_volatility"
+    ],
+    "feature_aggregation": "median_across_market_series",
+    "scaler": "StandardScaler on TRAIN only",
+    "clustering": "KMeans k=2..6 silhouette with >=2 per cluster; n_init=20; seed=42",
+    "decision_policy": "0.80*individual_score+0.20*training_cluster_mean_score; threshold=0.50",
+    "score_is_probability": false,
+    "training_labels_used": false
+  },
+  "evaluation": {
+    "train_topics": 94,
+    "unlabeled_test_topics": 23,
+    "provisional_historical_validation_topics": 30,
+    "independent_test_accuracy_available_before_new_labels": false
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "dataset": "SILLAGE_M2_V4_SYNTHETIQUE_600_V1",
+  "generator_version": "SILLAGE_SYNTH_V1_20261201",
+  "created_utc": "2026-12-01T18:37:50.105726+00:00",
+  "seed": 20261201,
+  "n_topics": 600,
+  "months_per_series": 94,
+  "period_start": "2019-01-01",
+  "period_end": "2026-10-01",
+  "markets": [
+    "FR",
+    "US",
+    "JP",
+    "KR",
+    "AE"
+  ],
+  "n_series": 2562,
+  "n_observations": 240828,
+  "n_future_reserved_rows": 30744,
+  "future_reserved_period": "2026-11-01 to 2027-10-01",
+  "split_topic_counts": {
+    "developpement_400": 400,
+    "reserve_200": 200
+  },
+  "split_rows": {
+    "developpement_400": 161868,
+    "reserve_200": 78960
+  },
+  "split_country_series": {
+    "developpement_400": 1722,
+    "reserve_200": 840
+  },
+  "split_zero_rows": {
+    "developpement_400": 12225,
+    "reserve_200": 18392
+  },
+  "label_counts_by_split": {
+    "developpement_400": {
+      "buzz": 180,
+      "tendance": 180,
+      "indetermine": 40
+    },
+    "reserve_200": {
+      "buzz": 60,
+      "tendance": 60,
+      "indetermine": 80
+    }
+  },
+  "scenario_counts": {
+    "developpement_400": {
+      "buzz_pic_chute": 60,
+      "buzz_rebonds_declin": 60,
+      "buzz_repli_lent": 60,
+      "tendance_progressive": 60,
+      "tendance_plateau": 60,
+      "tendance_pic_socle": 60,
+      "ambig_saisonnier": 14,
+      "ambig_signal_faible": 13,
+      "ambig_divergence_pays": 13
+    },
+    "reserve_200": {
+      "buzz_pic_chute": 20,
+      "buzz_rebonds_declin": 20,
+      "buzz_repli_lent": 20,
+      "tendance_progressive": 20,
+      "tendance_plateau": 20,
+      "tendance_pic_socle": 20,
+      "ambig_saisonnier": 26,
+      "ambig_signal_faible": 27,
+      "ambig_divergence_pays": 27
+    }
+  },
+  "decision_not_learned_from_m2": true,
+  "model_or_gt150_used_to_create_labels": false,
+  "calibration_with_test_23": false,
+  "heldout_challenge": "stronger noise, seasons, late timing, lower contrast, event shocks; independent RNG draws",
+  "warning": "Synthetic accuracy != real-world accuracy; synthetic labels reflect generator design only.",
+  "files": {
+    "data/developpement_400/FUTUR_SIMULE_12M_developpement.csv": {
+      "sha256": "2e13773a25d179ca37c80ace986dfaefd97dfdb74ed62c0c5fbc733bf5098539",
+      "bytes": 693735
+    },
+    "data/developpement_400/labels_developpement_400.csv": {
+      "sha256": "3f3b15e7e6674792e0fbd8905ecc5214388d049b21d72740f38b84aa013b2d21",
+      "bytes": 40243
+    },
+    "data/developpement_400/scenarios_developpement_400.csv": {
+      "sha256": "34cf4da64bdcf5fed3dd4aae331dfe2910c6b90f222c0a6b08f19198a27a322a",
+      "bytes": 96432
+    },
+    "data/developpement_400/series_m2_developpement_400.csv": {
+      "sha256": "bf3e90afca8d31ccdb4b0a2f8a92f9cf7a67710901f71aad7bb06d00b1605b99",
+      "bytes": 30217872
+    },
+    "data/reserve_200/NE_PAS_OUVRIR_AVANT_GEL_futur_simule_12M_reserve.csv": {
+      "sha256": "066872d5c645ab05f3e7a73ff242124e7a06f239fe400a854c3d5791223d72c2",
+      "bytes": 338763
+    },
+    "data/reserve_200/NE_PAS_OUVRIR_AVANT_GEL_labels_reserve_200.csv": {
+      "sha256": "4d73292190b7a21114be1bee5dff4311f82de60a05e2a54fed7e0c067556ec9c",
+      "bytes": 20443
+    },
+    "data/reserve_200/NE_PAS_OUVRIR_AVANT_GEL_scenarios_reserve_200.csv": {
+      "sha256": "837ba9dd8bab9576458c68d8bf9f85bbd8bf44bbb60f644bfccfaf27ea2020a1",
+      "bytes": 48904
+    },
+    "data/reserve_200/series_m2_reserve_200.csv": {
+      "sha256": "d1042e4719e3e42dd54301fefd511238b3aef2cc15b67692727e5a4c254bbd18",
+      "bytes": 14260727
+    }
+  }
+}

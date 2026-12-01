@@ -1,0 +1,10 @@
+﻿famille,n,n_buzz_gen,n_tendance_gen,n_ancien_indetermine,n_exploitables,n_revues,accuracy_sur_clairs_uniquement
+ambig_divergence_pays,27,0,0,27,22,5,
+ambig_saisonnier,26,0,0,26,22,4,
+ambig_signal_faible,27,0,0,27,10,17,
+buzz_pic_chute,20,20,0,0,19,1,1.0
+buzz_rebonds_declin,20,20,0,0,15,5,0.8
+buzz_repli_lent,20,20,0,0,19,1,1.0
+tendance_pic_socle,20,0,20,0,15,5,0.95
+tendance_plateau,20,0,20,0,16,4,1.0
+tendance_progressive,20,0,20,0,17,3,1.0

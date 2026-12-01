@@ -1,0 +1,17 @@
+{
+  "operation": "AUDIT_AVEUGLE_OBSERVATIONS",
+  "source_sha256": "5d273ccf48baaecc8c3988276bc87ecadc4c0fdf55e018b72ad84a172460fe78",
+  "date_utc": "2026-12-01T18:22:58.968154+00:00",
+  "n_topics": 23,
+  "n_markets": 107,
+  "n_rows": 10058,
+  "data_qa_counts": {
+    "SIGNAL_ANALYSABLE": 11,
+    "BLOQUE_SIGNAL": 7,
+    "REVUE_QUALITE": 5
+  },
+  "labels_read": false,
+  "model_read": false,
+  "independent_accuracy": null,
+  "interpretation": "Evaluation de qualite des signaux, PAS validation de la justesse buzz/tendance."
+}

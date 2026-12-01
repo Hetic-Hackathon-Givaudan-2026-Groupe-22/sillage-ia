@@ -1,0 +1,21 @@
+{
+  "schema_version": "m2_v43_candidate_v1",
+  "required_input_columns": ["topic_id", "country_iso2", "period_start", "value"],
+  "required_minimum_consecutive_months_per_usable_series": 24,
+  "prediction_scope": "global_topic_across_markets",
+  "output_fields": {
+    "topic_id": "string",
+    "as_of_month": "YYYY-MM",
+    "classification": "buzz | tendance | null",
+    "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER | REVUE_AMBIGUITE | REVUE_MODELE | REVUE_QUALITE | ABSTENTION_QUALITE",
+    "score_orientation_non_calibre": "float | null; not probability",
+    "risque_ambiguite_synthetique_non_calibre": "float | null; not probability of real-world risk",
+    "context_saisonnier": "boolean descriptive",
+    "context_pays_divergents": "boolean descriptive",
+    "qa_signal": "quality flag string",
+    "m2_version": "string"
+  },
+  "for_m3": "Only as-of features, train-time recreation of M2 without future leakage, ablation M3 versus M3+M2, no guarantee CNN fixes errors.",
+  "for_rag": "Support claims with time series and source provenance; separate observations from inferences; never portray synthetic as observed food trends.",
+  "production_validation_status": "EXPERIMENTAL_NOT_CERTIFIED"
+}
