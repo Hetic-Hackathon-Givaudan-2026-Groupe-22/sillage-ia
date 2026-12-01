@@ -1,0 +1,41 @@
+{
+  "status": "TRAIN_AUGMENTATION_PREPARED_NO_OLD_FILES_CHANGED",
+  "root": "C:\\Users\\chadh\\Projects\\Givaudan\\SILLAGE_M2_V4\\v42\\augmentation_indetermine\\datasets\\train_ambig_futur_v1",
+  "real_train_topics": 94,
+  "real_train_rows": 38070,
+  "new_synthetic_ambiguous_topics": 32,
+  "new_synthetic_rows": 12032,
+  "combined_topics": 126,
+  "combined_rows": 50102,
+  "fraction_real_rows_in_combined": 0.75985,
+  "future_alternative_rows_kept_out_of_training": 3072,
+  "distinct_scenario_family": "futur_non_identifiable_prefixe_emergent",
+  "historic_generator_families": [
+    "ambig_divergence_pays",
+    "ambig_saisonnier",
+    "ambig_signal_faible",
+    "buzz_pic_chute",
+    "buzz_rebonds_declin",
+    "buzz_repli_lent",
+    "tendance_pic_socle",
+    "tendance_plateau",
+    "tendance_progressive"
+  ],
+  "old_test_rows_changed": 0,
+  "old_validation_rows_changed": 0,
+  "reserve_200_opened": false,
+  "original_real_train_sha256": "23b7d13925ceea7ba3adab731c0513ff25f2a60c127ae8c220179cb1b64d73e5",
+  "hashes_new_files": {
+    "new_observations": "f71f5633616ec9fd3327ac9f5e3f76d03b289ff5bd21932ece30524fb397a981",
+    "labels": "5c41c1589649f9db4e387745f37a8345c1e2d96cfa7d73caa27173c6ef6fc1e0",
+    "futures": "c7c0fc66af0863aed4152c69aa6fcab126471ae43ccbec754e0142f27339c85d",
+    "combined": "0c5f98567e6a80cf71d67c56f42439147087e5e8902f7344c8cc736a3ff36c48"
+  },
+  "scientific_limits": [
+    "Les labels artificiels ne sont pas une verite metier reelle",
+    "La part de donnees reelles majoritaire concerne les lignes de la VUE combinee",
+    "KMeans apprend exclusivement sur 94 reels; le detecteur supervise apprend sur des exemples synthetiques",
+    "Famille generateur differente de toutes les familles de validation V1, mais aucune garantie de generalisation a un generateur inedit"
+  ],
+  "created_utc": "2026-12-01T21:26:24.536939+00:00"
+}

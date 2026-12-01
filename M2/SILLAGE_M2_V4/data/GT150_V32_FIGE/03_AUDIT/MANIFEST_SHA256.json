@@ -1,0 +1,40 @@
+{
+  "date_utc": "2026-12-01T15:22:35.350371+00:00",
+  "version": "M2_V3.2_DATA_SPLIT_V1",
+  "seed": 42,
+  "split_unit": "TOPIC_ID (tous les mois/pays du concept dans un seul split)",
+  "counts": {
+    "TEST_UNLABELED": {
+      "concepts": 23,
+      "rows": 10058
+    },
+    "TRAIN_UNLABELED": {
+      "concepts": 94,
+      "rows": 38070
+    },
+    "VALIDATION_HISTORICAL_LABELS": {
+      "concepts": 30,
+      "rows": 11656
+    }
+  },
+  "total_topics": 147,
+  "total_rows": 59784,
+  "source_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+  "historical_labels_sha256": "063b03264ddcbdd17d4aa1bc0a11dbfb13dd76bc421c7b71326dcc4e32fc5709",
+  "files_sha256": {
+    "00_SOURCES_ORIGINALES\\GT150_TECH_PASS_SOURCE_INCHANGEE.csv": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+    "00_SOURCES_ORIGINALES\\REFERENCE_30_LABELS_SOURCE_INCHANGEE.csv": "063b03264ddcbdd17d4aa1bc0a11dbfb13dd76bc421c7b71326dcc4e32fc5709",
+    "01_BASE_MAITRE\\INDEX_147_CONCEPTS_SPLITS_LABELS.csv": "4c4145f04b22d9fb24b9f94e1df00ba85835c92105d023c5fc4095b174deb718",
+    "01_BASE_MAITRE\\M2_GT150_MASTER_147_CONCEPTS_59784_LIGNES.csv": "f92b2f4601e45ece735216b32fcd686fde1be0f5db39be0426192f88c83254fb",
+    "02_SPLITS\\TEST_23_CONCEPTS_SANS_LABEL.csv": "c09b3011493442ab98c08fa613010a7fd76adbb7c07cf82903d36290f77c8778",
+    "02_SPLITS\\TRAIN_94_CONCEPTS_SANS_LABEL.csv": "23b7d13925ceea7ba3adab731c0513ff25f2a60c127ae8c220179cb1b64d73e5",
+    "02_SPLITS\\VALIDATION_30_CONCEPTS_LABELS_HISTORIQUES.csv": "2b61a2ba48a4f91887caed00445946df4943ea4afed8b9cf4bf3ba56f265cfe7",
+    "03_AUDIT\\CONTROLE_EFFECTIFS.csv": "c22d6873039f0846768aa75046a00eebb4060096fb2b7396fb25bba238ece295"
+  },
+  "labels_are_provisional": true,
+  "synthetic_used": false,
+  "rule": "VALIDATION labels ne participent ni au StandardScaler, ni au KMeans, ni a la politique de decision",
+  "test_note": "TEST_UNLABELED evalue la robustesse, pas l accuracy; validation 30 labels reservee pour controle externe provisoire",
+  "future_note": "Pour une optimisation supervisée ou du score en fonction des 30 labels, créer un NOUVEAU test étiqueté indépendant.",
+  "warning": "Les labels historiques peuvent avoir guidé la conception initiale des règles: validation hors echantillon du clustering, pas validation totalement indépendante du système."
+}

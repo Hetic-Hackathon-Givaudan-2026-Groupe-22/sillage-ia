@@ -1,0 +1,17 @@
+{
+  "status": "V43_FROZEN_BEFORE_RESERVED_TEST",
+  "run_id": "v43_dev_001",
+  "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+  "model_version": "SILLAGE_M2_V43_K2_94M_FUTURE_UNCERTAINTY",
+  "ambiguity_threshold": 0.125,
+  "training_code_sha256": "315987a7cadb3a5ba2a7d49e45ff553bac6c27b3a1bb4f85b2c9bf6fcb06c9a4",
+  "evaluation_code_sha256": "5baef66cdd7051dea9436907864c8c692bf56e9e6521dbd2ef4c187e1d74514c",
+  "original_dataset_manifest_sha256": "843d71767a77a8da6824b6020696eb7a5fea00ab86d53a2409190bc2b59e6d1a",
+  "protocol_version": "V43_RESERVE_120_BINAIRE_PLUS_80_DIAGNOSTIQUES_20261201",
+  "n_expected_clear": 120,
+  "n_expected_old_indeterminate_descriptive": 80,
+  "retrain_allowed_after_opening_for_this_test": false,
+  "reserved_files_opened_during_freeze": false,
+  "note": "Les 80 anciens indetermines sont saisonniers / locaux / faibles, PAS des labels independants de veritable incertitude future.",
+  "frozen_at_utc": "2026-12-01T22:02:21.093192+00:00"
+}

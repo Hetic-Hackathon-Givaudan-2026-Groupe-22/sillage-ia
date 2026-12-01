@@ -1,0 +1,84 @@
+{
+  "status": "V43_DEV_COMPLETE_RESERVE_NON_LUE",
+  "run": "C:\\Users\\chadh\\Projects\\Givaudan\\SILLAGE_M2_V4\\v43\\runs\\v43_dev_001",
+  "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+  "train_reel_94": 94,
+  "k": 2,
+  "n_clear_orig": 360,
+  "n_true_uncertain_train": 32,
+  "n_old_indeterminate_quarantined": 40,
+  "dev_oof": {
+    "threshold_selection_status": "CRITERES_DEV_ATTEINTS",
+    "threshold": 0.125,
+    "recall_uncertain_oof": 1.0,
+    "false_review_on_clear_oof": 0.09014084507042254,
+    "tp": 32,
+    "fn": 0,
+    "fp": 64,
+    "tn": 646,
+    "detector_only_recall_uncertain_oof": 1.0,
+    "detector_only_false_review_clear_oof": 0.0,
+    "n_groups": 392,
+    "folds": [
+      {
+        "fold": 0,
+        "groups_val": 79,
+        "ambiguous_val": 7
+      },
+      {
+        "fold": 1,
+        "groups_val": 78,
+        "ambiguous_val": 6
+      },
+      {
+        "fold": 2,
+        "groups_val": 78,
+        "ambiguous_val": 6
+      },
+      {
+        "fold": 3,
+        "groups_val": 78,
+        "ambiguous_val": 6
+      },
+      {
+        "fold": 4,
+        "groups_val": 79,
+        "ambiguous_val": 7
+      }
+    ],
+    "note": "Seuil optimise sur les memes OOF: diagnostic DEV, PAS evaluation independante."
+  },
+  "dev_classification_f1": 1.0,
+  "dev_tendance_recall": 1.0,
+  "dev_cm": [
+    [
+      180,
+      0
+    ],
+    [
+      0,
+      180
+    ]
+  ],
+  "train_real_gate_counts": {
+    "REVUE_AMBIGUITE": 36,
+    "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER": 27,
+    "REVUE_QUALITE": 16,
+    "ABSTENTION_QUALITE": 15
+  },
+  "train_real_accepted_rate_DIAGNOSTIC": 0.28723,
+  "goals": {
+    "dev_f1_synth_clear_ge_095": true,
+    "dev_tendance_recall_ge_095": true,
+    "dev_true_future_uncertainty_recall_oof_ge_080": true,
+    "dev_false_reviews_clear_oof_le_020": true,
+    "no_accepted_quality_abstention_train": true,
+    "disjoint_real_splits": true
+  },
+  "goals_dev_passed": true,
+  "real_test_23_opened": false,
+  "historical_label_30_opened": false,
+  "reserve_200_opened": false,
+  "warning": "Les labels des 32 futurs jumeaux sont synthetiques et ne constituent pas une verite metier; 5fold OOF sert aussi au choix du seuil. La CV est NON independante; les cas saisonniers/pays divergents ne sont pas labels ambigus par principe.",
+  "created_utc": "2026-12-01T21:44:31.398600+00:00"
+}
