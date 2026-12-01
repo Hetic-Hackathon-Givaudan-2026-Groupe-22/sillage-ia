@@ -1,0 +1,77 @@
+{
+  "status": "TEST_FINAL_SYNTHETIQUE_V43_TERMINE",
+  "run_id": "v43_dev_001",
+  "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+  "test_source_sha256": "d1042e4719e3e42dd54301fefd511238b3aef2cc15b67692727e5a4c254bbd18",
+  "n_total": 200,
+  "n_clear_label_generator": 120,
+  "n_old_indeterminate_descriptive_only": 80,
+  "class_order_true_rows_predicted_columns": [
+    "buzz",
+    "tendance"
+  ],
+  "matrix_binary_120": [
+    [
+      56,
+      4
+    ],
+    [
+      1,
+      59
+    ]
+  ],
+  "accuracy_synthetique_120": 0.9583333333333334,
+  "f1_macro_synthetique_120": 0.9583072753804461,
+  "rappel_tendance_synthetique_60": 0.9833333333333333,
+  "false_negative_tendance": 1,
+  "false_positive_tendance": 4,
+  "revues_parmi_clairs_120": 19,
+  "fraction_revue_parmi_clairs_120": 0.15833333333333333,
+  "accuracy_parmi_exploitables_clairs": 0.9900990099009901,
+  "n_clairs_exploitables": 101,
+  "gates_tous_200": {
+    "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER": 155,
+    "REVUE_QUALITE": 29,
+    "REVUE_MODELE": 6,
+    "ABSTENTION_QUALITE": 6,
+    "REVUE_AMBIGUITE": 4
+  },
+  "gates_80_anciens_indetermines": {
+    "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER": 54,
+    "REVUE_QUALITE": 18,
+    "ABSTENTION_QUALITE": 6,
+    "REVUE_AMBIGUITE": 2
+  },
+  "qa_abstention_incorrectement_exploitable": 0,
+  "par_classe": [
+    {
+      "classe": "buzz",
+      "precision": 0.9824561403508771,
+      "rappel": 0.9333333333333333,
+      "f1": 0.9572649572649573,
+      "n": 60
+    },
+    {
+      "classe": "tendance",
+      "precision": 0.9365079365079365,
+      "rappel": 0.9833333333333333,
+      "f1": 0.959349593495935,
+      "n": 60
+    }
+  ],
+  "objectifs_final": {
+    "f1_macro_synth_120_ge_095": true,
+    "rappel_tendance_synth_60_ge_095": true,
+    "revue_non_exploitation_sur_120_clairs_le_020": true,
+    "aucune_qa_abstention_exploitable": true,
+    "aucun_chevauchement_reel_train_test_validation": true,
+    "reconnaissance_vraie_incertitude_future_ge_080": null
+  },
+  "tous_les_objectifs_testables_sur_ce_holdout_atteints": true,
+  "six_objectifs_totalement_valides": false,
+  "non_evaluable_sur_cette_reserve": "La reserve originale de 80 indetermine est composee de saisonnalite, divergences geographiques et signaux faibles; ce ne sont pas des labels de vraie incertitude temporelle. Le rappel reel de l incertitude future n est pas evaluable ici.",
+  "interpretation": "TEST SYNTHETIQUE HORS OPTIMISATION, non performance commerciale sur vrais concepts alimentaires. Les 23 concepts TEST reels ne disposent pas de labels independants.",
+  "aucun_refit": true,
+  "reserve_lue_apres_gel": true,
+  "date_utc": "2026-12-01T22:02:39.920090+00:00"
+}
