@@ -1,0 +1,15 @@
+{
+  "status": "AUDIT_REEL_SANS_FIT",
+  "source_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+  "test_topics": 23,
+  "gates_test": {
+    "REVUE_AMBIGUITE": 8,
+    "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER": 8,
+    "REVUE_QUALITE": 4,
+    "ABSTENTION_QUALITE": 2,
+    "REVUE_MODELE": 1
+  },
+  "historical_agreement_not_independent_accuracy": 0.9666666666666667,
+  "test_real_accuracy": null,
+  "warning": "TEST reel 23 deja analyse pendant le developpement historique; aucune accuracy sans nouveaux labels."
+}
