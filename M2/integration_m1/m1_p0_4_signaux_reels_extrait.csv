@@ -1,0 +1,5 @@
+ingredient,country,source,metric,normalization_scope,date,value,baseline_past_median,robust_z,growth_lag,is_raw_anomaly,is_new_emergence,is_synthetic
+dalgona_coffee,FR,google_trends_ui,search_interest_index,gt_dalgona_coffee_FR_20261112_001,2026-02-01,13.0,0.0,13.0,13.0,True,True,False
+dubai_chocolate,JP,google_trends_ui,search_interest_index,gt_dubai_chocolate_JP_20261112_001,2026-01-01,47.0,14.5,5.48024,3.27273,True,True,False
+matcha,FR,google_trends_ui,search_interest_index,gt_matcha_FR_20261112_001,2026-05-01,85.0,75.5,4.27177,0.34921,True,True,False
+pistachio,JP,google_trends_ui,search_interest_index,gt_pistachio_JP_20261112_001,2026-02-01,45.0,28.5,5.56455,0.55172,True,True,False

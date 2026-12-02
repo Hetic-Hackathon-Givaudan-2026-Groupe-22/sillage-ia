@@ -1,0 +1,29 @@
+{
+  "status": "VALIDATION_TECHNIQUE_M1_M2_SANS_FIT",
+  "date_validation": "2026-12-02",
+  "created_utc": "2026-12-02T08:09:15.788875+00:00",
+  "n_m1_topics": 4,
+  "n_m1_signals_filtered": 4,
+  "n_topics_matched_gt150": 4,
+  "n_topics_predicted": 4,
+  "n_predictions_exploitables": 2,
+  "gates": {
+    "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER": 2,
+    "REVUE_AMBIGUITE": 2
+  },
+  "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+  "m1_source_sha256": "93c4ede307eeb7496cfe0284be215e3379460c0bcac4800a8a705e7eb88cc425",
+  "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+  "no_refit": true,
+  "future_gt_rows_in_input": 0,
+  "m1_input_scope": "Lot P0 historique extrait",
+  "accuracy_reelle": null,
+  "source": "Résumé des résultats console transmis par l’exécutante ; les prédictions individuelles n’ont pas été jointes au présent rapport.",
+  "run_relative": "M2/integration_m1/runs/m1_p0_001",
+  "limites": [
+    "Test d'integration uniquement, pas de labels independants pour calculer l'accuracy.",
+    "M2 a ete entraine sur les series globales jusqu'en 2026-10 : ce test retrospectif n'est pas une validation prospective.",
+    "Normalisation Google Trends potentiellement retrospective.",
+    "Le P0 historique n'est pas la sortie M1 complete sur 147 concepts."
+  ]
+}
