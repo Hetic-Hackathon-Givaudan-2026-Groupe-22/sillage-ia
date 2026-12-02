@@ -1,0 +1,34 @@
+{
+  "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+  "purpose": "Input evidence for the SILLAGE LLM/RAG agent, not a standalone news/product verifier",
+  "required_fields_per_record": [
+    "schema_version", "topic_id", "country_iso2", "as_of_month",
+    "decision_6_months", "forecast_target", "evidence", "m1_context",
+    "m2_context", "forecasts_main_v1", "trajectory_exploratory_v2",
+    "rag_factual_summary_fr", "restrictions"
+  ],
+  "decision_6_months": [
+    "PERSISTANCE_PROBABLE", "ESSOUFFLEMENT_PROBABLE", "REVUE_INCERTITUDE",
+    "ABSTENTION_QUALITE", "REVUE_M2_NON_VALIDEE"
+  ],
+  "decision_semantics": {
+    "PERSISTANCE_PROBABLE": "Both classifiers favor maintenance of relative GT search interest for a six-month window; NOT a verified commercial durability label",
+    "ESSOUFFLEMENT_PROBABLE": "Both classifiers favor a decline of relative GT search interest; NOT a sales forecast",
+    "REVUE_INCERTITUDE": "Classifiers disagree or have weak support; no categorical claim",
+    "ABSTENTION_QUALITE": "Observation quality gate not met; no categorical claim",
+    "REVUE_M2_NON_VALIDEE": "M2 frozen global topic classification is not cleared; avoid an automatic business conclusion"
+  },
+  "relative_interest_unit": "Google Trends relative index [0,100], NOT count, volume, revenue, profit or market share",
+  "duration_censorship": "Any estimated duration is restricted to [0,6] months; 6 means at least through the six-month modeled horizon, not indefinite",
+  "observed_vs_predicted": "evidence contains observed facts only; forecasts_main_v1 and trajectory_exploratory_v2 are model outputs and must never be cited as observed events",
+  "rag_policy": {
+    "quote_or_cite_sources": true,
+    "never_invent_sources": true,
+    "no_commercial_sales_claim": true,
+    "no_independent_accuracy_claim": true,
+    "explain_reasons_for_abstention": true,
+    "do_not_present_model_scores_as_calibrated_probabilities": true,
+    "do_not_turn_creative_recommendations_into_observed_facts": true
+  },
+  "independent_production_status": "EXPERIMENTAL_NOT_BUSINESS_VALIDATED"
+}

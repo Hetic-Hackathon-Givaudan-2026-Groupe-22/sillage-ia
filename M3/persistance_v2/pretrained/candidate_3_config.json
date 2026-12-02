@@ -1,0 +1,30 @@
+{
+  "config": {
+    "width": 16,
+    "dropout": 0.2,
+    "lr": 0.0003
+  },
+  "best_epoch": 19,
+  "validation_metrics": {
+    "n": 484,
+    "positives": 393,
+    "positive_prevalence": 0.811983,
+    "accuracy": 0.8016528925619835,
+    "balanced_accuracy": 0.7385286469255934,
+    "precision_persistence": 0.9090909090909091,
+    "recall_persistence": 0.8396946564885496,
+    "F1_persistence": 0.873015873015873,
+    "Brier_uncalibrated": 0.15291797975099602,
+    "roc_auc": 0.7857282666442972,
+    "confusion_matrix_truth_rows_0_1": [
+      [
+        58,
+        33
+      ],
+      [
+        63,
+        330
+      ]
+    ]
+  }
+}

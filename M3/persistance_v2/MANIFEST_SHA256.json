@@ -1,0 +1,99 @@
+{
+  "package": "SILLAGE_M3_V2_PERSISTANCE_AGENT_REAL_GT150_20261202",
+  "origin": "GT150 real 2019-01 to 2026-10, 94 TRAIN / 30 VALIDATION / 23 TEST reserved",
+  "synthetic_data_used": false,
+  "m2_model_changed": false,
+  "m3_v1_model_changed": false,
+  "test23_opened": false,
+  "models": [
+    "CNN_V2_6month_direct",
+    "logistic_portable_real_GT150",
+    "previous_CNN_V1_1_3_6_months_is_external"
+  ],
+  "files": {
+    ".gitignore": {
+      "bytes": 232,
+      "sha256": "5d5dcc67e7483e10137c7353a80d3697f78e5b9fad1b9b8c3f69bd90d613096f"
+    },
+    "README.md": {
+      "bytes": 6322,
+      "sha256": "62afd99ea0f20be9349473214d0966ee0de089e35420fde9bcefeb6bc9944f77"
+    },
+    "docs/CONTRAT_AGENT_RAG_V2.json": {
+      "bytes": 2103,
+      "sha256": "c8a02ead9b24472262ffdcf1ac86bf6354fc8b3828db08b1c83a7c452dbdbee6"
+    },
+    "docs/RAPPORT_V2_REEL_ET_LIMITES.md": {
+      "bytes": 6926,
+      "sha256": "65d864cf7ed2e370e81717fc497ece013ce3ea9a7d90de7850a5db7c4255735b"
+    },
+    "pretrained/baseline_persistence_logistic_portable.json": {
+      "bytes": 1175,
+      "sha256": "df6477f61d1773105c37074fc1c4d5d9f5c20b69f5f829bfde4a0ce2fa6bda0c"
+    },
+    "pretrained/bootstrap_real_validation_30_topics.json": {
+      "bytes": 497,
+      "sha256": "a233df6136527fddc4e0b4ddf6f6a34c465206c6bf3259bc35cf26fae243d929"
+    },
+    "pretrained/candidate_1_config.json": {
+      "bytes": 624,
+      "sha256": "3cba998d9debb1d3cbb97fe28c3dc51f7f328391123e1bce1ef72deac4de4152"
+    },
+    "pretrained/candidate_1_history.csv": {
+      "bytes": 1622,
+      "sha256": "97e5e86fca32374a16ca1501207a1676c64d157f8f0e0c4da01898c94dc22c2b"
+    },
+    "pretrained/candidate_2_config.json": {
+      "bytes": 625,
+      "sha256": "1aad8ef30762f2140b9822bcd971ad7421887c0c1f7601c6eedef5a9eabd3204"
+    },
+    "pretrained/candidate_2_history.csv": {
+      "bytes": 1721,
+      "sha256": "28472a5013bab801e2dace7db4e6dd0ed170416a01b94e9e6163e550e2f2b2ff"
+    },
+    "pretrained/candidate_3_config.json": {
+      "bytes": 625,
+      "sha256": "f4bebb515578efa79fa831b80ff0361519a732fb0a216ed311df6a7ba5729178"
+    },
+    "pretrained/candidate_3_history.csv": {
+      "bytes": 2005,
+      "sha256": "87a441ba1c8db9ae3da54be15abf2be9e2aec53f4ee59c533b409816bfc787f6"
+    },
+    "pretrained/modele_persistence_6m_cnn_v2_state_dict.pt": {
+      "bytes": 51077,
+      "sha256": "d4e635542997ed62359f230e7777f55ff4f5510a374b91bd42f99e93f5d2d721"
+    },
+    "pretrained/rapport_validation_real.json": {
+      "bytes": 6148,
+      "sha256": "f3eb501050a964deafb350fa4da10533aa1de26fe4531ef354eab6d2eff84bbe"
+    },
+    "pretrained/validation_by_country.csv": {
+      "bytes": 433,
+      "sha256": "1215d61e974b53756c789b010d68a9de7c403c00cc94484e15b7a65c92326770"
+    },
+    "pretrained/validation_predictions_real.csv": {
+      "bytes": 153833,
+      "sha256": "2e1b89eba2dd11ee4c57f274e9fbe4023152ec3f60550893b629359f80364113"
+    },
+    "requirements.txt": {
+      "bytes": 94,
+      "sha256": "d3830ec3486577723d71d2c2fc9eb50df6d166c35a86f941d7db0106e49ab19a"
+    },
+    "src/bootstrap_real_validation.py": {
+      "bytes": 1950,
+      "sha256": "f68fe7c881b71cabe36c298fc1b458ba96b2e5e002b93ca285929c27201fa882"
+    },
+    "src/persistence_v2.py": {
+      "bytes": 22547,
+      "sha256": "5407dce190f4c6d36766edd93f98469f3ceba56e7b6c59971ea9c53411b98b77"
+    },
+    "src/predict_agent.py": {
+      "bytes": 12044,
+      "sha256": "408777656ace63156c3d568642de69c8b71e60131ab03a2cd0cf776f22face18"
+    },
+    "tests/test_real_gt150.py": {
+      "bytes": 2276,
+      "sha256": "8e0eecdcf68ce28f9629d0e0c5c7f8b42bfeb59b9c84c6913a6673e88e192e58"
+    }
+  }
+}
