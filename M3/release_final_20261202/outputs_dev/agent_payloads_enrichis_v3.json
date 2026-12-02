@@ -1,0 +1,2090 @@
+[
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "dalgona_coffee",
+    "country_iso2": "AE",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "ABSTENTION_QUALITE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.2965,
+    "score_cnn_not_calibrated": 0.3111,
+    "score_logistic_not_calibrated": 0.2818,
+    "threshold_reference_index": 5.0,
+    "predicted_duration_months_censored_at_6": 0,
+    "predicted_six_month_rule_by_trajectory": false,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 0.0
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 0.0
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 0.0
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 0.35
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 0.38
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 0.34
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 0.42
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 0.47
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 0.5
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-02-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "buzz",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=AE&q=dalgona%20coffee",
+        "normalization_scope_id": "gt_reference_2014_2026_dalgona_coffee_AE",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 0.0,
+        "median_last_3m_index": 0.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Signal historique insuffisant : aucune conclusion fiable sur sa persistance.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "ABSTENTION_QUALITE",
+      "decision_agent_secure": "ABSTENTION_QUALITE",
+      "score_not_calibrated": 0.385956,
+      "quality_gate_24_months": false,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_reference_2014_2026_dalgona_coffee_AE",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=AE&q=dalgona%20coffee",
+      "rag_sentence_fr": "Signal insuffisant pour conclure à six mois.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "dalgona_coffee",
+    "country_iso2": "JP",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "ABSTENTION_QUALITE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.2957,
+    "score_cnn_not_calibrated": 0.3125,
+    "score_logistic_not_calibrated": 0.2789,
+    "threshold_reference_index": 5.0,
+    "predicted_duration_months_censored_at_6": 0,
+    "predicted_six_month_rule_by_trajectory": false,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 0.22
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 0.0
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 0.0
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 0.16
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 0.21
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 0.16
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 0.18
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 0.15
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 0.1
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-02-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "buzz",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=JP&q=dalgona%20coffee",
+        "normalization_scope_id": "gt_reference_2014_2026_dalgona_coffee_JP",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 0.0,
+        "median_last_3m_index": 0.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Signal historique insuffisant : aucune conclusion fiable sur sa persistance.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "ABSTENTION_QUALITE",
+      "decision_agent_secure": "ABSTENTION_QUALITE",
+      "score_not_calibrated": 0.500147,
+      "quality_gate_24_months": false,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_reference_2014_2026_dalgona_coffee_JP",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=JP&q=dalgona%20coffee",
+      "rag_sentence_fr": "Signal insuffisant pour conclure à six mois.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "dalgona_coffee",
+    "country_iso2": "KR",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "ABSTENTION_QUALITE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.3006,
+    "score_cnn_not_calibrated": 0.32,
+    "score_logistic_not_calibrated": 0.2812,
+    "threshold_reference_index": 5.0,
+    "predicted_duration_months_censored_at_6": 0,
+    "predicted_six_month_rule_by_trajectory": false,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 0.0
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 0.0
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 0.11
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 0.04
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 0.12
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 0.17
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 0.33
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 0.45
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 0.5
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-02-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "buzz",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=KR&q=dalgona%20coffee",
+        "normalization_scope_id": "gt_reference_2014_2026_dalgona_coffee_KR",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 0.0,
+        "median_last_3m_index": 0.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Signal historique insuffisant : aucune conclusion fiable sur sa persistance.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "ABSTENTION_QUALITE",
+      "decision_agent_secure": "ABSTENTION_QUALITE",
+      "score_not_calibrated": 0.447275,
+      "quality_gate_24_months": false,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_reference_2014_2026_dalgona_coffee_KR",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=KR&q=dalgona%20coffee",
+      "rag_sentence_fr": "Signal insuffisant pour conclure à six mois.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "dalgona_coffee",
+    "country_iso2": "US",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "ABSTENTION_QUALITE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.4225,
+    "score_cnn_not_calibrated": 0.3197,
+    "score_logistic_not_calibrated": 0.5254,
+    "threshold_reference_index": 5.0,
+    "predicted_duration_months_censored_at_6": 0,
+    "predicted_six_month_rule_by_trajectory": false,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 0.91
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 0.73
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 0.56
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 0.98
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 1.01
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 1.0
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 1.11
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 1.17
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 1.22
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-02-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "buzz",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=US&q=dalgona%20coffee",
+        "normalization_scope_id": "gt_reference_2014_2026_dalgona_coffee_US",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 1.0,
+        "median_last_3m_index": 1.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Signal historique insuffisant : aucune conclusion fiable sur sa persistance.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "ABSTENTION_QUALITE",
+      "decision_agent_secure": "ABSTENTION_QUALITE",
+      "score_not_calibrated": 0.374121,
+      "quality_gate_24_months": false,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_reference_2014_2026_dalgona_coffee_US",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=US&q=dalgona%20coffee",
+      "rag_sentence_fr": "Signal insuffisant pour conclure à six mois.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "dubai_chocolate",
+    "country_iso2": "AE",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "REVUE_M2_NON_VALIDEE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.7969,
+    "score_cnn_not_calibrated": 0.8777,
+    "score_logistic_not_calibrated": 0.7162,
+    "threshold_reference_index": 20.0,
+    "predicted_duration_months_censored_at_6": 6,
+    "predicted_six_month_rule_by_trajectory": true,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 35.09
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 32.99
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 26.27
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 33.4
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 36.39
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 36.84
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 35.09
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 32.21
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 28.43
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-01-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "buzz",
+      "operational_gate": "REVUE_AMBIGUITE",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=AE&q=dubai%20chocolate",
+        "normalization_scope_id": "gt_reference_2014_2026_dubai_chocolate_AE",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 31.0,
+        "median_last_3m_index": 25.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Conclusion automatique suspendue : classification M2 à revoir.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "PERSISTANCE_PROBABLE",
+      "decision_agent_secure": "REVUE_M2_NON_VALIDEE",
+      "score_not_calibrated": 0.938344,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_reference_2014_2026_dubai_chocolate_AE",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=AE&q=dubai%20chocolate",
+      "rag_sentence_fr": "La décision M2 doit être revue avant toute conclusion métier.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "dubai_chocolate",
+    "country_iso2": "FR",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "REVUE_M2_NON_VALIDEE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.7795,
+    "score_cnn_not_calibrated": 0.9057,
+    "score_logistic_not_calibrated": 0.6533,
+    "threshold_reference_index": 6.4,
+    "predicted_duration_months_censored_at_6": 6,
+    "predicted_six_month_rule_by_trajectory": true,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 8.75
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 14.77
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 21.65
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 8.11
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 10.74
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 14.6
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 18.95
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 21.77
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 21.64
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-01-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "buzz",
+      "operational_gate": "REVUE_AMBIGUITE",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=FR&q=dubai%20chocolate",
+        "normalization_scope_id": "gt_reference_2014_2026_dubai_chocolate_FR",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 5.0,
+        "median_last_3m_index": 8.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Conclusion automatique suspendue : classification M2 à revoir.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "REVUE_INCERTITUDE",
+      "decision_agent_secure": "REVUE_M2_NON_VALIDEE",
+      "score_not_calibrated": 0.772228,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_reference_2014_2026_dubai_chocolate_FR",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=FR&q=dubai%20chocolate",
+      "rag_sentence_fr": "La décision M2 doit être revue avant toute conclusion métier.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "dubai_chocolate",
+    "country_iso2": "JP",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "REVUE_M2_NON_VALIDEE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.9721,
+    "score_cnn_not_calibrated": 0.988,
+    "score_logistic_not_calibrated": 0.9562,
+    "threshold_reference_index": 16.0,
+    "predicted_duration_months_censored_at_6": 6,
+    "predicted_six_month_rule_by_trajectory": true,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 24.41
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 39.32
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 53.1
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 30.9
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 39.12
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 44.14
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 45.32
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 42.7
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 35.83
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-01-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "buzz",
+      "operational_gate": "REVUE_AMBIGUITE",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=JP&q=dubai%20chocolate",
+        "normalization_scope_id": "gt_reference_2014_2026_dubai_chocolate_JP",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 15.0,
+        "median_last_3m_index": 20.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Conclusion automatique suspendue : classification M2 à revoir.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "REVUE_INCERTITUDE",
+      "decision_agent_secure": "REVUE_M2_NON_VALIDEE",
+      "score_not_calibrated": 0.871481,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_reference_2014_2026_dubai_chocolate_JP",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=JP&q=dubai%20chocolate",
+      "rag_sentence_fr": "La décision M2 doit être revue avant toute conclusion métier.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "dubai_chocolate",
+    "country_iso2": "KR",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "REVUE_M2_NON_VALIDEE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.9278,
+    "score_cnn_not_calibrated": 0.963,
+    "score_logistic_not_calibrated": 0.8927,
+    "threshold_reference_index": 9.6,
+    "predicted_duration_months_censored_at_6": 6,
+    "predicted_six_month_rule_by_trajectory": true,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 9.37
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 33.62
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 29.73
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 25.83
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 32.86
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 36.68
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 36.86
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 33.47
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 26.48
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-01-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "buzz",
+      "operational_gate": "REVUE_AMBIGUITE",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=KR&q=dubai%20chocolate",
+        "normalization_scope_id": "gt_reference_2014_2026_dubai_chocolate_KR",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 10.0,
+        "median_last_3m_index": 12.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Conclusion automatique suspendue : classification M2 à revoir.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "REVUE_INCERTITUDE",
+      "decision_agent_secure": "REVUE_M2_NON_VALIDEE",
+      "score_not_calibrated": 0.897884,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_reference_2014_2026_dubai_chocolate_KR",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=KR&q=dubai%20chocolate",
+      "rag_sentence_fr": "La décision M2 doit être revue avant toute conclusion métier.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "matcha",
+    "country_iso2": "AE",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "REVUE_INCERTITUDE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.5878,
+    "score_cnn_not_calibrated": 0.4154,
+    "score_logistic_not_calibrated": 0.7601,
+    "threshold_reference_index": 61.6,
+    "predicted_duration_months_censored_at_6": 6,
+    "predicted_six_month_rule_by_trajectory": true,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 57.89
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 60.35
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 70.39
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 64.67
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 61.63
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 61.43
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 64.21
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 68.15
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 72.42
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-05-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "tendance",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=AE&q=matcha",
+        "normalization_scope_id": "gt_reference_2014_2026_matcha_AE",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 61.0,
+        "median_last_3m_index": 77.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Les modèles ne convergent pas suffisamment : revue humaine nécessaire.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "REVUE_INCERTITUDE",
+      "decision_agent_secure": "REVUE_INCERTITUDE",
+      "score_not_calibrated": 0.667516,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_reference_2014_2026_matcha_AE",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=AE&q=matcha",
+      "rag_sentence_fr": "Informations insuffisamment discriminantes : conclusion suspendue.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "matcha",
+    "country_iso2": "FR",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "PERSISTANCE_PROBABLE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.858,
+    "score_cnn_not_calibrated": 0.8275,
+    "score_logistic_not_calibrated": 0.8885,
+    "threshold_reference_index": 64.0,
+    "predicted_duration_months_censored_at_6": 6,
+    "predicted_six_month_rule_by_trajectory": true,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 72.36
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 69.97
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 80.32
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 75.77
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 74.89
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 76.07
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 79.3
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 82.97
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 85.7
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-05-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "tendance",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=FR&q=matcha",
+        "normalization_scope_id": "gt_reference_2014_2026_matcha_FR",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 80.0,
+        "median_last_3m_index": 80.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Maintien du signal de recherche sur six mois favorisé par deux modèles, sans garantie.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "PERSISTANCE_PROBABLE",
+      "decision_agent_secure": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "score_not_calibrated": 0.958566,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_reference_2014_2026_matcha_FR",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=FR&q=matcha",
+      "rag_sentence_fr": "Le maintien relatif de l’intérêt de recherche sur six mois est favorisé par le modèle, sans garantie.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "matcha",
+    "country_iso2": "JP",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "PERSISTANCE_PROBABLE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.9351,
+    "score_cnn_not_calibrated": 0.9294,
+    "score_logistic_not_calibrated": 0.9408,
+    "threshold_reference_index": 46.4,
+    "predicted_duration_months_censored_at_6": 6,
+    "predicted_six_month_rule_by_trajectory": true,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 73.99
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 63.35
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 86.62
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 64.42
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 66.31
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 69.31
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 72.96
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 75.96
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 76.69
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-05-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "tendance",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=JP&q=matcha",
+        "normalization_scope_id": "gt_reference_2014_2026_matcha_JP",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 77.0,
+        "median_last_3m_index": 58.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Maintien du signal de recherche sur six mois favorisé par deux modèles, sans garantie.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "PERSISTANCE_PROBABLE",
+      "decision_agent_secure": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "score_not_calibrated": 0.958485,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_reference_2014_2026_matcha_JP",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=JP&q=matcha",
+      "rag_sentence_fr": "Le maintien relatif de l’intérêt de recherche sur six mois est favorisé par le modèle, sans garantie.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "matcha",
+    "country_iso2": "KR",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "REVUE_INCERTITUDE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.3468,
+    "score_cnn_not_calibrated": 0.6467,
+    "score_logistic_not_calibrated": 0.0468,
+    "threshold_reference_index": 60.8,
+    "predicted_duration_months_censored_at_6": 0,
+    "predicted_six_month_rule_by_trajectory": false,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 22.04
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 48.78
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 46.23
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 58.89
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 59.66
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 60.31
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 60.83
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 61.14
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 61.27
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-05-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "tendance",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=KR&q=matcha",
+        "normalization_scope_id": "gt_reference_2014_2026_matcha_KR",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 16.0,
+        "median_last_3m_index": 76.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Les modèles ne convergent pas suffisamment : revue humaine nécessaire.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "ESSOUFFLEMENT_PROBABLE",
+      "decision_agent_secure": "RISQUE_ESSOUFFLEMENT_A_VERIFIER",
+      "score_not_calibrated": 0.263875,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_reference_2014_2026_matcha_KR",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=KR&q=matcha",
+      "rag_sentence_fr": "Risque d’essoufflement du signal de recherche : vérification humaine requise.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "matcha",
+    "country_iso2": "US",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "PERSISTANCE_PROBABLE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.8883,
+    "score_cnn_not_calibrated": 0.8594,
+    "score_logistic_not_calibrated": 0.9171,
+    "threshold_reference_index": 60.0,
+    "predicted_duration_months_censored_at_6": 6,
+    "predicted_six_month_rule_by_trajectory": true,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 63.52
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 71.97
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 94.89
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 70.33
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 70.43
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 73.08
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 78.37
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 84.59
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 88.61
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-05-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "tendance",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=US&q=matcha",
+        "normalization_scope_id": "gt_reference_2014_2026_matcha_US",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 67.0,
+        "median_last_3m_index": 75.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Maintien du signal de recherche sur six mois favorisé par deux modèles, sans garantie.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "PERSISTANCE_PROBABLE",
+      "decision_agent_secure": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "score_not_calibrated": 0.925594,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_reference_2014_2026_matcha_US",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=US&q=matcha",
+      "rag_sentence_fr": "Le maintien relatif de l’intérêt de recherche sur six mois est favorisé par le modèle, sans garantie.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "pistachio",
+    "country_iso2": "AE",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "ESSOUFFLEMENT_PROBABLE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.1316,
+    "score_cnn_not_calibrated": 0.2617,
+    "score_logistic_not_calibrated": 0.0016,
+    "threshold_reference_index": 38.4,
+    "predicted_duration_months_censored_at_6": 6,
+    "predicted_six_month_rule_by_trajectory": true,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 34.6
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 40.32
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 32.31
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 46.2
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 43.98
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 41.52
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 39.89
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 38.84
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 38.93
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-02-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "tendance",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=AE&q=%D9%81%D8%B3%D8%AA%D9%82%20%D8%AD%D9%84%D8%A8%D9%8A",
+        "normalization_scope_id": "gt_pistachio_AE_20261112_001",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 48.0,
+        "median_last_3m_index": 48.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Risque d’essoufflement du signal de recherche sur six mois, sans garantie.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "REVUE_INCERTITUDE",
+      "decision_agent_secure": "REVUE_INCERTITUDE",
+      "score_not_calibrated": 0.523527,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_pistachio_AE_20261112_001",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=AE&q=%D9%81%D8%B3%D8%AA%D9%82%20%D8%AD%D9%84%D8%A8%D9%8A",
+      "rag_sentence_fr": "Informations insuffisamment discriminantes : conclusion suspendue.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "pistachio",
+    "country_iso2": "FR",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "PERSISTANCE_PROBABLE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.9142,
+    "score_cnn_not_calibrated": 0.9296,
+    "score_logistic_not_calibrated": 0.8988,
+    "threshold_reference_index": 34.4,
+    "predicted_duration_months_censored_at_6": 6,
+    "predicted_six_month_rule_by_trajectory": true,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 41.92
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 49.62
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 49.18
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 45.18
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 47.65
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 50.3
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 52.4
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 53.06
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 51.86
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-02-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "tendance",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=FR&q=pistache",
+        "normalization_scope_id": "gt_pistachio_FR_20261112_001",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 41.0,
+        "median_last_3m_index": 43.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Maintien du signal de recherche sur six mois favorisé par deux modèles, sans garantie.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "PERSISTANCE_PROBABLE",
+      "decision_agent_secure": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "score_not_calibrated": 0.967524,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_pistachio_FR_20261112_001",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=FR&q=pistache",
+      "rag_sentence_fr": "Le maintien relatif de l’intérêt de recherche sur six mois est favorisé par le modèle, sans garantie.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "pistachio",
+    "country_iso2": "JP",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "PERSISTANCE_PROBABLE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.852,
+    "score_cnn_not_calibrated": 0.8798,
+    "score_logistic_not_calibrated": 0.8242,
+    "threshold_reference_index": 20.8,
+    "predicted_duration_months_censored_at_6": 6,
+    "predicted_six_month_rule_by_trajectory": true,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 28.74
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 34.27
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 28.5
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 29.99
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 32.47
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 34.51
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 35.45
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 34.86
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 33.02
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-02-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "tendance",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=JP&q=%E3%83%94%E3%82%B9%E3%82%BF%E3%83%81%E3%82%AA",
+        "normalization_scope_id": "gt_pistachio_JP_20261112_001",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 25.0,
+        "median_last_3m_index": 26.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Maintien du signal de recherche sur six mois favorisé par deux modèles, sans garantie.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "PERSISTANCE_PROBABLE",
+      "decision_agent_secure": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "score_not_calibrated": 0.983879,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_pistachio_JP_20261112_001",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=JP&q=%E3%83%94%E3%82%B9%E3%82%BF%E3%83%81%E3%82%AA",
+      "rag_sentence_fr": "Le maintien relatif de l’intérêt de recherche sur six mois est favorisé par le modèle, sans garantie.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "pistachio",
+    "country_iso2": "KR",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "REVUE_INCERTITUDE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.6776,
+    "score_cnn_not_calibrated": 0.8202,
+    "score_logistic_not_calibrated": 0.535,
+    "threshold_reference_index": 10.4,
+    "predicted_duration_months_censored_at_6": 6,
+    "predicted_six_month_rule_by_trajectory": true,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 11.52
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 31.98
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 10.1
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 21.22
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 25.29
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 26.86
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 25.87
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 22.82
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 18.23
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-02-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "tendance",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=KR&q=%ED%94%BC%EC%8A%A4%ED%83%80%EC%B9%98%EC%98%A4",
+        "normalization_scope_id": "gt_pistachio_KR_20261112_001",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 14.0,
+        "median_last_3m_index": 13.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Les modèles ne convergent pas suffisamment : revue humaine nécessaire.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "PERSISTANCE_PROBABLE",
+      "decision_agent_secure": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "score_not_calibrated": 0.936856,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_pistachio_KR_20261112_001",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=KR&q=%ED%94%BC%EC%8A%A4%ED%83%80%EC%B9%98%EC%98%A4",
+      "rag_sentence_fr": "Le maintien relatif de l’intérêt de recherche sur six mois est favorisé par le modèle, sans garantie.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  },
+  {
+    "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+    "topic_id": "pistachio",
+    "country_iso2": "US",
+    "as_of_month": "2026-10",
+    "forecast_target": "relative_google_search_interest_not_sales",
+    "decision_6_months": "PERSISTANCE_PROBABLE",
+    "decision_is_business_certified": false,
+    "score_consensus_not_calibrated": 0.967,
+    "score_cnn_not_calibrated": 0.9587,
+    "score_logistic_not_calibrated": 0.9753,
+    "threshold_reference_index": 47.2,
+    "predicted_duration_months_censored_at_6": 6,
+    "predicted_six_month_rule_by_trajectory": true,
+    "forecasts_main_v1": {
+      "M_plus_1": {
+        "month": "2026-11",
+        "index": 64.33
+      },
+      "M_plus_3": {
+        "month": "2027-01",
+        "index": 74.78
+      },
+      "M_plus_6": {
+        "month": "2027-04",
+        "index": 75.56
+      }
+    },
+    "trajectory_exploratory_v2": [
+      {
+        "horizon_months": 1,
+        "month": "2026-11",
+        "index": 63.37
+      },
+      {
+        "horizon_months": 2,
+        "month": "2026-12",
+        "index": 66.47
+      },
+      {
+        "horizon_months": 3,
+        "month": "2027-01",
+        "index": 69.96
+      },
+      {
+        "horizon_months": 4,
+        "month": "2027-02",
+        "index": 72.89
+      },
+      {
+        "horizon_months": 5,
+        "month": "2027-03",
+        "index": 74.3
+      },
+      {
+        "horizon_months": 6,
+        "month": "2027-04",
+        "index": 73.31
+      }
+    ],
+    "m1_context": {
+      "last_detection_date": "2026-02-01",
+      "historical_detection_only": true
+    },
+    "m2_context": {
+      "classification_global": "tendance",
+      "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+      "m2_as_of_month": "2026-10",
+      "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+    },
+    "evidence": [
+      {
+        "dataset": "GT150",
+        "metric": "relative_search_interest_index_0_100",
+        "source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=US&q=pistachio",
+        "normalization_scope_id": "gt_pistachio_US_20261112_001",
+        "last_observed_month": "2026-10",
+        "last_observed_index": 59.0,
+        "median_last_3m_index": 59.0,
+        "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+      }
+    ],
+    "rag_factual_summary_fr": "Maintien du signal de recherche sur six mois favorisé par deux modèles, sans garantie.",
+    "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+    "restrictions": [
+      "Uncalibrated model scores, not confidence percentages",
+      "GT150 normalization is retrospective",
+      "Duration right-censored at 6 months",
+      "V2 performance selected on development validation, not independent TEST",
+      "M2 classifies the global concept, M3 forecast is market-specific",
+      "No real labels of commercial market durability"
+    ],
+    "m3_persistence_v3": {
+      "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+      "decision_6m_raw_statistical_model": "PERSISTANCE_PROBABLE",
+      "decision_agent_secure": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "score_not_calibrated": 0.980222,
+      "quality_gate_24_months": true,
+      "observation_latest_month": "2026-10",
+      "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "evidence_normalization_scope": "gt_pistachio_US_20261112_001",
+      "evidence_source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=US&q=pistachio",
+      "rag_sentence_fr": "Le maintien relatif de l’intérêt de recherche sur six mois est favorisé par le modèle, sans garantie.",
+      "horizon_months": 6,
+      "duration_exact_months_known": false,
+      "confidence_calibrated": false,
+      "requires_independent_validation": true,
+      "cannot_claim": [
+        "sales",
+        "commercial_success",
+        "causal_propagation",
+        "trend_duration_beyond_6_months"
+      ]
+    }
+  }
+]

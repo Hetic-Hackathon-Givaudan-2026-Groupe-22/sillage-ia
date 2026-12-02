@@ -1,0 +1,17 @@
+{
+  "status": "GROUP_BOOTSTRAP_DESCRIPTIVE_VALIDATION_NOT_INDEPENDENT",
+  "n_topics": 30,
+  "n_reps": 2000,
+  "accepted_accuracy_CI95_by_topic": [
+    0.8050847457627118,
+    0.9493880981143966
+  ],
+  "coverage_of_eligible_CI95_by_topic": [
+    0.3934128527765649,
+    0.5833369191049914
+  ],
+  "limits": [
+    "Resampling reflects 30 development validation topics, not a new independent test",
+    "Model and thresholds reviewed on the same validation, so these intervals can be optimistic"
+  ]
+}

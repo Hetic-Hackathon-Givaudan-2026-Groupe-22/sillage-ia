@@ -1,0 +1,6 @@
+# M3 root ignores *.pt; this checkpoint is a reviewed, SHA-256-verified
+# real-data artifact intentionally included in the documented release.
+!pretrained/modele_persistence_6m_cnn_v2_state_dict.pt
+__pycache__/
+.pytest_cache/
+*.pyc

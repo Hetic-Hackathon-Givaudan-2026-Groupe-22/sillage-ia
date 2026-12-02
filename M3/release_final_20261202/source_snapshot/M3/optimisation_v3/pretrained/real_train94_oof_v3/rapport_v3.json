@@ -1,0 +1,381 @@
+{
+  "status": "V3_REAL_TRAIN94_GROUP_CV_VALIDATION30_DIAGNOSTIC_TEST_UNOPENED",
+  "method": "TRAIN-only repeated topic-stratified 4-fold CV; no synthetic, no TEST",
+  "created_utc": "2026-12-02T10:26:19.196970+00:00",
+  "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+  "phase1_input_sha256": {
+    "phase1_manifest": "56ebda65e85e40ab8cabb29fa99a3d02e75f84b357ff736d635fa397acdf3c11",
+    "train_npz": "23ea55d5889148fce82ec6ae4731ba90e290a85ffc74f7e11a9ecb7da67dde17",
+    "train_meta": "a6b0201161b70a9dea8a8e44106be3172c062b3eb66f7ed31a3abf8df3f5a9a0",
+    "validation_npz": "a209ebc2c37ab257d01193b07ad68825f17028324dce15fc49f9d38293f7bc0c",
+    "validation_meta": "61ac80f5c09bcb86b1c54ab2f2d5a3a0bbd3f7b98c29f1c9758264174353af06"
+  },
+  "train_topics_total": 94,
+  "train_topics_quality_eligible": 72,
+  "train_eligible_windows": 8497,
+  "train_positive_prevalence": 0.809344474520419,
+  "validation_topics_total": 30,
+  "validation_quality_eligible_windows": 484,
+  "best_candidate_train_oof": "HGB_15",
+  "candidate_selection": "max mean_auc - 0.25*mean_brier on TRAIN grouped CV ONLY",
+  "candidate_cv": [
+    {
+      "name": "HGB_15",
+      "features": 44,
+      "mean_auc": 0.8739017336370833,
+      "mean_brier": 0.09982839678727608,
+      "min_auc": 0.8716482029021413,
+      "runs": [
+        {
+          "name": "HGB_15",
+          "seed": 42,
+          "auc": 0.8716482029021413,
+          "brier": 0.10066338303785285,
+          "n": 8497
+        },
+        {
+          "name": "HGB_15",
+          "seed": 2026,
+          "auc": 0.8761552643720255,
+          "brier": 0.0989934105366993,
+          "n": 8497
+        }
+      ],
+      "selection_objective": 0.8489446344402644
+    },
+    {
+      "name": "HGB_7",
+      "features": 44,
+      "mean_auc": 0.8734390623962143,
+      "mean_brier": 0.10019371841159816,
+      "min_auc": 0.8725124632654563,
+      "runs": [
+        {
+          "name": "HGB_7",
+          "seed": 42,
+          "auc": 0.8725124632654563,
+          "brier": 0.10060856708543983,
+          "n": 8497
+        },
+        {
+          "name": "HGB_7",
+          "seed": 2026,
+          "auc": 0.8743656615269721,
+          "brier": 0.0997788697377565,
+          "n": 8497
+        }
+      ],
+      "selection_objective": 0.8483906327933147
+    },
+    {
+      "name": "HGB_15_NO_MARKET",
+      "features": 39,
+      "mean_auc": 0.8686491651362477,
+      "mean_brier": 0.10205196879400678,
+      "min_auc": 0.867198588244587,
+      "runs": [
+        {
+          "name": "HGB_15_NO_MARKET",
+          "seed": 42,
+          "auc": 0.867198588244587,
+          "brier": 0.10225242745220167,
+          "n": 8497
+        },
+        {
+          "name": "HGB_15_NO_MARKET",
+          "seed": 2026,
+          "auc": 0.8700997420279084,
+          "brier": 0.1018515101358119,
+          "n": 8497
+        }
+      ],
+      "selection_objective": 0.843136172937746
+    },
+    {
+      "name": "EXTRA_100",
+      "features": 44,
+      "mean_auc": 0.8692367383136128,
+      "mean_brier": 0.13307130353808105,
+      "min_auc": 0.8690770990077857,
+      "runs": [
+        {
+          "name": "EXTRA_100",
+          "seed": 42,
+          "auc": 0.86939637761944,
+          "brier": 0.13346764711050527,
+          "n": 8497
+        },
+        {
+          "name": "EXTRA_100",
+          "seed": 2026,
+          "auc": 0.8690770990077857,
+          "brier": 0.13267495996565684,
+          "n": 8497
+        }
+      ],
+      "selection_objective": 0.8359689124290925
+    },
+    {
+      "name": "LR_C0.1",
+      "features": 44,
+      "mean_auc": 0.8645038839430774,
+      "mean_brier": 0.1453954826295225,
+      "min_auc": 0.8634009051463368,
+      "runs": [
+        {
+          "name": "LR_C0.1",
+          "seed": 42,
+          "auc": 0.8634009051463368,
+          "brier": 0.14591500794511056,
+          "n": 8497
+        },
+        {
+          "name": "LR_C0.1",
+          "seed": 2026,
+          "auc": 0.8656068627398181,
+          "brier": 0.1448759573139345,
+          "n": 8497
+        }
+      ],
+      "selection_objective": 0.8281550132856967
+    }
+  ],
+  "gate_thresholds_train_only": {
+    "lower": 0.375,
+    "upper": 0.9,
+    "coverage": 0.6325762033658938,
+    "precision_essoufflement": 0.810477657935285,
+    "precision_persistence": 0.96191282268303,
+    "balanced_accuracy_accepted": 0.85934926102307,
+    "n_essoufflement": 649,
+    "n_persistence": 4726
+  },
+  "gate_threshold_selection_status": "TRAIN_OOF_SELECTED_OPTMISTIC_ESTIMATES",
+  "validation_development_NOT_independent": true,
+  "validation_metrics": {
+    "n_all": 744,
+    "n_quality_eligible": 484,
+    "n_quality_abstention": 260,
+    "n_accepted": 291,
+    "coverage_of_quality_eligible": 0.6012396694214877,
+    "n_review_uncertainty": 193,
+    "n_pred_persistence": 237,
+    "n_pred_essoufflement": 54,
+    "roc_auc_eligible": 0.8542068618404497,
+    "brier_eligible": 0.11103127333031167,
+    "positive_prevalence_eligible": 0.8119834710743802,
+    "accuracy_accepted": 0.9209621993127147,
+    "balanced_accuracy_accepted": 0.8959583645911477,
+    "precision_persistence_accepted": 0.9746835443037974,
+    "precision_essoufflement_accepted": 0.6851851851851852,
+    "confusion_matrix_accepted_truth_rows_0_1": [
+      [
+        37,
+        6
+      ],
+      [
+        17,
+        231
+      ]
+    ],
+    "validation_by_country": [
+      {
+        "country_iso2": "AE",
+        "n_all": 174,
+        "n_quality_eligible": 96,
+        "n_quality_abstention": 78,
+        "n_accepted": 56,
+        "coverage_of_quality_eligible": 0.5833333333333334,
+        "n_review_uncertainty": 40,
+        "n_pred_persistence": 48,
+        "n_pred_essoufflement": 8,
+        "roc_auc_eligible": 0.8510452961672473,
+        "brier_eligible": 0.08744516176771995,
+        "positive_prevalence_eligible": 0.8541666666666666,
+        "accuracy_accepted": 0.9285714285714286,
+        "balanced_accuracy_accepted": 0.8541666666666667,
+        "precision_persistence_accepted": 0.9583333333333334,
+        "precision_essoufflement_accepted": 0.75,
+        "confusion_matrix_accepted_truth_rows_0_1": [
+          [
+            6,
+            2
+          ],
+          [
+            2,
+            46
+          ]
+        ]
+      },
+      {
+        "country_iso2": "FR",
+        "n_all": 150,
+        "n_quality_eligible": 93,
+        "n_quality_abstention": 57,
+        "n_accepted": 61,
+        "coverage_of_quality_eligible": 0.6559139784946236,
+        "n_review_uncertainty": 32,
+        "n_pred_persistence": 52,
+        "n_pred_essoufflement": 9,
+        "roc_auc_eligible": 0.9079822616407983,
+        "brier_eligible": 0.08301341268623638,
+        "positive_prevalence_eligible": 0.8817204301075269,
+        "accuracy_accepted": 0.9344262295081968,
+        "balanced_accuracy_accepted": 0.9642857142857143,
+        "precision_persistence_accepted": 1.0,
+        "precision_essoufflement_accepted": 0.5555555555555556,
+        "confusion_matrix_accepted_truth_rows_0_1": [
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            52
+          ]
+        ]
+      },
+      {
+        "country_iso2": "JP",
+        "n_all": 138,
+        "n_quality_eligible": 90,
+        "n_quality_abstention": 48,
+        "n_accepted": 47,
+        "coverage_of_quality_eligible": 0.5222222222222223,
+        "n_review_uncertainty": 43,
+        "n_pred_persistence": 30,
+        "n_pred_essoufflement": 17,
+        "roc_auc_eligible": 0.8271428571428572,
+        "brier_eligible": 0.13809258878292374,
+        "positive_prevalence_eligible": 0.7777777777777778,
+        "accuracy_accepted": 0.8297872340425532,
+        "balanced_accuracy_accepted": 0.8573232323232323,
+        "precision_persistence_accepted": 0.9666666666666667,
+        "precision_essoufflement_accepted": 0.5882352941176471,
+        "confusion_matrix_accepted_truth_rows_0_1": [
+          [
+            10,
+            1
+          ],
+          [
+            7,
+            29
+          ]
+        ]
+      },
+      {
+        "country_iso2": "KR",
+        "n_all": 138,
+        "n_quality_eligible": 84,
+        "n_quality_abstention": 54,
+        "n_accepted": 31,
+        "coverage_of_quality_eligible": 0.36904761904761907,
+        "n_review_uncertainty": 53,
+        "n_pred_persistence": 28,
+        "n_pred_essoufflement": 3,
+        "roc_auc_eligible": 0.7790626902008521,
+        "brier_eligible": 0.21640692258696362,
+        "positive_prevalence_eligible": 0.6309523809523809,
+        "accuracy_accepted": 0.9354838709677419,
+        "balanced_accuracy_accepted": 0.8,
+        "precision_persistence_accepted": 0.9285714285714286,
+        "precision_essoufflement_accepted": 1.0,
+        "confusion_matrix_accepted_truth_rows_0_1": [
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            26
+          ]
+        ]
+      },
+      {
+        "country_iso2": "US",
+        "n_all": 144,
+        "n_quality_eligible": 121,
+        "n_quality_abstention": 23,
+        "n_accepted": 96,
+        "coverage_of_quality_eligible": 0.7933884297520661,
+        "n_review_uncertainty": 25,
+        "n_pred_persistence": 79,
+        "n_pred_essoufflement": 17,
+        "roc_auc_eligible": 0.9283018867924528,
+        "brier_eligible": 0.05799701565769976,
+        "positive_prevalence_eligible": 0.8760330578512396,
+        "accuracy_accepted": 0.9479166666666666,
+        "balanced_accuracy_accepted": 0.9398954703832753,
+        "precision_persistence_accepted": 0.9873417721518988,
+        "precision_essoufflement_accepted": 0.7647058823529411,
+        "confusion_matrix_accepted_truth_rows_0_1": [
+          [
+            13,
+            1
+          ],
+          [
+            4,
+            78
+          ]
+        ]
+      }
+    ]
+  },
+  "prior_v2_diagnostic": {
+    "n_accepted": 239,
+    "coverage_of_quality_eligible": 0.493801652892562,
+    "accepted_accuracy": 0.8870292887029289,
+    "accepted_balanced_accuracy": 0.8494304698623636
+  },
+  "bootstrap_differences_descriptive": {
+    "n_bootstrap": 1000,
+    "resampling_unit": "topic_id",
+    "delta_coverage_new_minus_v2": 0.10743801652892565,
+    "delta_coverage_ci95": [
+      0.00888805243787453,
+      0.22550940438871472
+    ],
+    "delta_accepted_accuracy_new_minus_v2": 0.03393291060978587,
+    "delta_accepted_accuracy_ci95": [
+      -0.008168890674174572,
+      0.07172848912442274
+    ],
+    "warning": "Descriptive, validation repeatedly used; not independent superiority proof."
+  },
+  "threshold_sensitivity_NO_REFIT": [
+    {
+      "ratio": 0.7,
+      "n_quality_eligible": 484,
+      "positive_prevalence_eligible": 0.8925619834710744,
+      "accuracy_accepted_same_model": 0.8762886597938144,
+      "balanced_accuracy_accepted_same_model": 0.9104243542435424
+    },
+    {
+      "ratio": 0.8,
+      "n_quality_eligible": 484,
+      "positive_prevalence_eligible": 0.8119834710743802,
+      "accuracy_accepted_same_model": 0.9209621993127147,
+      "balanced_accuracy_accepted_same_model": 0.8959583645911477
+    },
+    {
+      "ratio": 0.9,
+      "n_quality_eligible": 484,
+      "positive_prevalence_eligible": 0.6590909090909091,
+      "accuracy_accepted_same_model": 0.8900343642611683,
+      "balanced_accuracy_accepted_same_model": 0.810702980743867
+    }
+  ],
+  "M1_M2_used_as_predictors": false,
+  "m2_model_changed": false,
+  "test_opened": false,
+  "warning": [
+    "GT150 indices retrospectively normalized; real prospective backtest remains unverified.",
+    "Six-month maintenance is a measurable index proxy, NOT real commercial trend durability.",
+    "TRAIN OOF used to select model/threshold; OOF quality estimates optimistic.",
+    "VALIDATION_30 was viewed in V1/V2 and here; differences NOT an independent proof.",
+    "Scores are NOT certified probabilities. Predictions concern search interest, NOT sales.",
+    "TEST23 reserved until final configuration freeze and independent protocol."
+  ],
+  "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+  "v2_validation_csv_sha256": "2e1b89eba2dd11ee4c57f274e9fbe4023152ec3f60550893b629359f80364113"
+}

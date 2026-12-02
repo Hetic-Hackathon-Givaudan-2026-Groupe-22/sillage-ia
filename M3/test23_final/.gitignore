@@ -1,0 +1,7 @@
+# Do not publish independent test predictions or labels in the public repository.
+runs/
+**/predictions_blind.csv
+**/predictions_scored.csv
+**/test23_metrics.json
+**/test23_by_country.csv
+**/test23_by_topic.csv

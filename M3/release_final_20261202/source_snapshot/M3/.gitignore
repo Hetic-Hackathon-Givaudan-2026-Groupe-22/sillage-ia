@@ -1,0 +1,8 @@
+# Ne pas publier les runs volumineux / labels de test avant le gel.
+runs/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pt
+*.pth
+*.joblib

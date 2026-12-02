@@ -1,0 +1,28 @@
+{
+  "status": "M3_V3_AGENT_REAL_DATA_INFERENCE_NO_REFIT",
+  "n_input_rows": 18,
+  "n_output_rows": 18,
+  "n_excluded_rows": 0,
+  "operational_gates": {
+    "MAINTIEN_RELATIF_PROBABLE_6M": 7,
+    "ABSTENTION_QUALITE": 4,
+    "REVUE_M2_NON_VALIDEE": 4,
+    "REVUE_INCERTITUDE": 2,
+    "RISQUE_ESSOUFFLEMENT_A_VERIFIER": 1
+  },
+  "source_hashes": {
+    "gt150": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+    "v2_payload": "04937d3db2ab61929a2813c547b796b58e93d41872a35592a396b7da34b18410",
+    "v3_model": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9"
+  },
+  "test_opened": false,
+  "m2_refit": false,
+  "v1_v2_refit": false,
+  "v3_refit": false,
+  "warnings": [
+    "Only search interest, not commercial sales",
+    "V3 validation is development diagnostic",
+    "GT retrospective normalization"
+  ],
+  "created_utc": "2026-12-02T10:38:27.497886+00:00"
+}

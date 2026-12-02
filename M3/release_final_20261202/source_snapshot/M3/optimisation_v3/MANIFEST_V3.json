@@ -1,0 +1,26 @@
+{
+  "release": "SILLAGE_M3_OPTIMISATION_V3_REEL_20261202",
+  "created_utc": "2026-12-02T10:28:59.620845+00:00",
+  "source": "GT150 real only; Phase1 TRAIN94 / validation30; no TEST",
+  "files_sha256": {
+    ".gitignore": "8512445229fedb67cc24ff7023ee2d14f5d57d18bda2e9503a852a05e6f5037b",
+    "INSTRUCTIONS_DEMARRAGE.txt": "fcbf832070f989941e47a9843a469cbd3ea6c09fdb72e122512ea176ceabca86",
+    "README.md": "67789b6b64c9070b3811aa6e07bb9709ceb0d182cea5861b5ccd5a3e7dc1f285",
+    "docs/CONTRAT_RAG_V3.md": "192f4644b7b174f823e1df6290460b1d974c86de397cb56ca2f8fa42edfb7ff8",
+    "pretrained/real_train94_oof_v3/metriques_par_pays_validation.json": "a6bd6ea7e6188f632814343b79b95b028ee36bf2ca82adce46dc9e1551bc00e4",
+    "pretrained/real_train94_oof_v3/modele_v3.joblib": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+    "pretrained/real_train94_oof_v3/predictions_validation_v3.csv": "7693a6600e447a887a30d6be11fc95977b01114be2cb9c7f1c5ff34c842058cd",
+    "pretrained/real_train94_oof_v3/rapport_v3.json": "e0a2fdf6dbb7b24a036d3599d543191086e0c9e75729f7e0cfc5ef3bf477ca2c",
+    "pretrained/real_train94_oof_v3/selection_cv_train.csv": "f386003435736b6149d7b8c247e7135763442386e6d8155df389d62a5e78d937",
+    "requirements.txt": "8e17ab8444e5bdd4bbc0980db6133b6cb3b8cc60105ac24e3ba8a9f533ec94f5",
+    "src/enrichir_agent_v3.py": "f7972c926cd2cc706e200a4c34c299f90eeeff1afe093e2a8c4d1aee8f5ebebf",
+    "src/optimiser_v3.py": "231b64dcf92eea38a96eefa98095893a2c90e874d23629745b8e67ac4fbe5f74",
+    "src/verifier_v3.py": "8d94b28c52b7359f159082be0a204d8b064fd1c97b4e5da7962ddd50d954cdac",
+    "tests/test_reel_v3.py": "2f00f3421398b0b0b801dcbdeea77f8e989a32aeaa1e08de30f5c7390d5f533b"
+  },
+  "notes": [
+    "Pretrained sklearn 1.8.0",
+    "No synthetic training/evaluation",
+    "M2 and CNN V1/V2 frozen"
+  ]
+}

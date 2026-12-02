@@ -1,0 +1,10 @@
+﻿scenario_family,n_topic_country_rows,n_topics,abstention_quality,review_uncertainty,directional_persist,directional_fade,fraction_withheld_from_direction
+ambig_divergence_pays,60,13,9,10,40,1,0.31666666666666665
+ambig_saisonnier,61,14,0,25,18,18,0.4098360655737705
+ambig_signal_faible,60,13,60,0,0,0,1.0
+buzz_pic_chute,250,60,99,91,45,15,0.76
+buzz_rebonds_declin,261,60,114,101,34,12,0.8237547892720306
+buzz_repli_lent,266,60,61,71,129,5,0.49624060150375937
+tendance_pic_socle,258,60,0,6,252,0,0.023255813953488372
+tendance_plateau,253,60,0,21,231,1,0.08300395256916997
+tendance_progressive,253,60,0,8,244,1,0.03162055335968379

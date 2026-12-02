@@ -1,0 +1,11 @@
+SILLAGE -- OPTIMISATION M3 V3, GT150 REEL UNIQUEMENT
+
+1. Extraire M3/optimisation_v3 à la racine de sillage-ia.
+2. cd ~/Projects/Givaudan/sillage-ia
+3. py -3.12 -m pip install -r M3/optimisation_v3/requirements.txt
+4. py -3.12 -m pytest M3/optimisation_v3/tests/test_reel_v3.py -q
+5. Si besoin : py -3.12 M3/optimisation_v3/src/optimiser_v3.py --out M3/optimisation_v3/runs/retrain_reel_001
+6. Pour RAG : consulter M3/optimisation_v3/README.md et docs/CONTRAT_RAG_V3.md.
+
+Ne pas lancer TEST; ne pas modifier M2, CNN V1, CNN V2; ne pas publier
+les scores de validation comme certifications ou probabilities.

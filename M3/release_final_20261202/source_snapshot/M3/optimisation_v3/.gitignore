@@ -1,0 +1,5 @@
+# Local experiments. Pretrained audited V3 artefacts are versioned separately.
+runs/
+__pycache__/
+.pytest_cache/
+*.pyc

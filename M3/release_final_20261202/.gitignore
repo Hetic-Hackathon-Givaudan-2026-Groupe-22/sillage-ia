@@ -1,0 +1,9 @@
+# Only local copies of original externally sourced data (licence / duplication review)
+private_raw/
+# Machine-generated extended attestation not part of the frozen release
+proofs/LOCAL_PROVENANCE_VALIDATED.json
+
+# Frozen weights and validated scientific output files are meant to be tracked
+!*.pt
+!*.joblib
+!SOURCE_SNAPSHOT_COMPLETE.tar.gz

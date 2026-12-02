@@ -1,0 +1,37 @@
+{
+  "status": "M3_CNN1D_VAL_REAL_COMPLETE_TEST_UNOPENED",
+  "model": "CNN1DMultiHorizon_24months+residual_best_baseline",
+  "date_utc": "2026-12-02T08:32:29.793671+00:00",
+  "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+  "n_train": 53055,
+  "n_val": 3224,
+  "train_topics": 94,
+  "validation_topics": 30,
+  "test_opened": false,
+  "m2_used": false,
+  "m1_used": false,
+  "best_epoch_selected_on_validation": 19,
+  "epochs_executed": 20,
+  "best_val_mae_overall": 6.40140078865366,
+  "delta_MAE_baseline_minus_cnn_by_horizon": {
+    "1": 0.4612413890048028,
+    "3": 1.2581329619069113,
+    "6": 1.0954402562140695
+  },
+  "inputs_sha256": {
+    "manifest_phase1": "56ebda65e85e40ab8cabb29fa99a3d02e75f84b357ff736d635fa397acdf3c11",
+    "train_npz": "23ea55d5889148fce82ec6ae4731ba90e290a85ffc74f7e11a9ecb7da67dde17",
+    "train_metadata": "a6b0201161b70a9dea8a8e44106be3172c062b3eb66f7ed31a3abf8df3f5a9a0",
+    "validation_npz": "a209ebc2c37ab257d01193b07ad68825f17028324dce15fc49f9d38293f7bc0c",
+    "validation_metadata": "61ac80f5c09bcb86b1c54ab2f2d5a3a0bbd3f7b98c29f1c9758264174353af06"
+  },
+  "model_state_dict_sha256": "347ae41d5ff7f0ac4c9eede549f45c08752ea47ab89b07bb6ce4a8a26872adb5",
+  "limitations": [
+    "Les series GT sont normalisees retrospectivement sur une plage incluant le futur.",
+    "53k fenetres se recouvrent: pas 53k exemples independants.",
+    "Validation sur concepts distincts; non equivalente a deployment prospectif.",
+    "Selection des epoques sur validation => scores de validation non independants du choix du modele.",
+    "M2 et M1 ne sont pas inclus dans cet apprentissage: future ablation uniquement avec donnees as-of.",
+    "Aucune performance commerciale verifiee."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "package": "SILLAGE_M3_TEST23_FINAL_GEL_PRETEST_20261202",
+  "created": "2026-12-02",
+  "test23_current_status": "TEST_UNOPENED",
+  "scope": "Technical preregistration, two-stage blind prediction / single evaluation, no model refit",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 210,
+      "sha256": "5cb156be08bf5200240228ef157129fdff30bee6b86c872a8f6ba269a96d865e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4509,
+      "sha256": "a1e1d164989405630bd98c30ce824d46dbb41e7c88a354a0cacdd56e6ff1d186"
+    },
+    {
+      "path": "docs/PROTOCOLE_VERROUILLE_TEST23.json",
+      "bytes": 3739,
+      "sha256": "a725bad91a10322e5e0bd1d545b79a4cb0ae669fba69dbda627286adca39db8a"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 53,
+      "sha256": "60220169693891d3ab764bcdd6c1d8948506163142406390f758d51265b340f9"
+    },
+    {
+      "path": "src/test23.py",
+      "bytes": 35621,
+      "sha256": "eb3abbef24f5c913a8014fa0ab7afabe4098313c19de0bb82f44f8aa306cb221"
+    },
+    {
+      "path": "tests/test_validation_reproduction_real.py",
+      "bytes": 3244,
+      "sha256": "86a8981dc1fdd42bebf5dd9281c8e615748d05cc972af53d193b484765339a06"
+    }
+  ]
+}
