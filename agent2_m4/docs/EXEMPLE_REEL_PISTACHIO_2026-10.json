@@ -1,0 +1,266 @@
+{
+  "schema_version": "sillage_agent2_m4_v1",
+  "topic_id": "pistachio",
+  "as_of_month": "2026-10",
+  "markets_analyzed": [
+    "FR",
+    "US",
+    "JP",
+    "KR",
+    "AE"
+  ],
+  "markets_excluded": [],
+  "causality_claimed": false,
+  "human_decision_required": true,
+  "data_provenance": {
+    "dataset": "GT150 TECH_PASS (02_M3_M4_SERIES_94MOIS_TECH_PASS.csv)",
+    "sha256": "0fae8d392d722e0c18304c3c761ff0ce47dec9f8974a595d0a795667d4923ba4",
+    "sha256_check": "identique_apres_fin_de_ligne_CRLF",
+    "last_month_used": "2026-10",
+    "rows_after_as_of_used": 0
+  },
+  "method": {
+    "first_signal": "M4 v0.1 : un mois T est confirmé si >= 2 des 3 derniers mois dépassent la médiane des 12 mois précédents + seuil max(8 pts, 35 %, 2×MAD) ; sensibilité 6/8/12 pts",
+    "lagged_correlation": "variations mensuelles, lags -12..+12, >= 36 mois, r >= 0.3, indicatif"
+  },
+  "lead_market_candidate": {
+    "market": "JP",
+    "first_signal_month": "2020-03",
+    "stable_across_thresholds": true,
+    "status": "candidat, non causal"
+  },
+  "first_signals": [
+    {
+      "market": "JP",
+      "first_signal_month": "2020-03",
+      "evidence_id": "E1",
+      "early_boundary_flag": true
+    },
+    {
+      "market": "AE",
+      "first_signal_month": "2020-04",
+      "evidence_id": "E2",
+      "early_boundary_flag": true
+    },
+    {
+      "market": "US",
+      "first_signal_month": "2021-01",
+      "evidence_id": "E3",
+      "early_boundary_flag": false
+    },
+    {
+      "market": "FR",
+      "first_signal_month": "2024-04",
+      "evidence_id": "E4",
+      "early_boundary_flag": false
+    },
+    {
+      "market": "KR",
+      "first_signal_month": "2024-08",
+      "evidence_id": "E5",
+      "early_boundary_flag": false
+    }
+  ],
+  "lags": [
+    {
+      "from_market": "JP",
+      "to_market": "AE",
+      "method": "first_signal",
+      "lag_months": 1,
+      "unit": "mois calendaires",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "note": null
+    },
+    {
+      "from_market": "JP",
+      "to_market": "US",
+      "method": "first_signal",
+      "lag_months": 10,
+      "unit": "mois calendaires",
+      "evidence_ids": [
+        "E1",
+        "E3"
+      ],
+      "note": null
+    },
+    {
+      "from_market": "JP",
+      "to_market": "FR",
+      "method": "first_signal",
+      "lag_months": 49,
+      "unit": "mois calendaires",
+      "evidence_ids": [
+        "E1",
+        "E4"
+      ],
+      "note": null
+    },
+    {
+      "from_market": "JP",
+      "to_market": "KR",
+      "method": "first_signal",
+      "lag_months": 53,
+      "unit": "mois calendaires",
+      "evidence_ids": [
+        "E1",
+        "E5"
+      ],
+      "note": null
+    },
+    {
+      "from_market": "JP",
+      "to_market": "FR",
+      "method": "lagged_correlation",
+      "lag_months": 6,
+      "unit": "mois",
+      "correlation": 0.35,
+      "evidence_ids": [
+        "E6"
+      ],
+      "note": null
+    },
+    {
+      "from_market": "JP",
+      "to_market": "US",
+      "method": "lagged_correlation",
+      "lag_months": null,
+      "unit": "mois",
+      "correlation": 0.238,
+      "evidence_ids": [
+        "E7"
+      ],
+      "note": "corrélation trop faible"
+    },
+    {
+      "from_market": "JP",
+      "to_market": "KR",
+      "method": "lagged_correlation",
+      "lag_months": null,
+      "unit": "mois",
+      "correlation": 0.091,
+      "evidence_ids": [
+        "E8"
+      ],
+      "note": "corrélation trop faible"
+    },
+    {
+      "from_market": "JP",
+      "to_market": "AE",
+      "method": "lagged_correlation",
+      "lag_months": null,
+      "unit": "mois",
+      "correlation": 0.178,
+      "evidence_ids": [
+        "E9"
+      ],
+      "note": "corrélation trop faible"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "market": "JP",
+      "type": "first_confirmed_rise",
+      "month": "2020-03",
+      "text": "Japon (JP) : premier signal de hausse confirmé 2020-03.",
+      "source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=JP&q=%E3%83%94%E3%82%B9%E3%82%BF%E3%83%81%E3%82%AA",
+      "query": "ピスタチオ"
+    },
+    {
+      "id": "E2",
+      "market": "AE",
+      "type": "first_confirmed_rise",
+      "month": "2020-04",
+      "text": "Émirats arabes unis (AE) : premier signal de hausse confirmé 2020-04.",
+      "source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=AE&q=%D9%81%D8%B3%D8%AA%D9%82%20%D8%AD%D9%84%D8%A8%D9%8A",
+      "query": "فستق حلبي"
+    },
+    {
+      "id": "E3",
+      "market": "US",
+      "type": "first_confirmed_rise",
+      "month": "2021-01",
+      "text": "États-Unis (US) : premier signal de hausse confirmé 2021-01.",
+      "source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=US&q=pistachio",
+      "query": "pistachio"
+    },
+    {
+      "id": "E4",
+      "market": "FR",
+      "type": "first_confirmed_rise",
+      "month": "2024-04",
+      "text": "France (FR) : premier signal de hausse confirmé 2024-04.",
+      "source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=FR&q=pistache",
+      "query": "pistache"
+    },
+    {
+      "id": "E5",
+      "market": "KR",
+      "type": "first_confirmed_rise",
+      "month": "2024-08",
+      "text": "Corée du Sud (KR) : premier signal de hausse confirmé 2024-08.",
+      "source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=KR&q=%ED%94%BC%EC%8A%A4%ED%83%80%EC%B9%98%EC%98%A4",
+      "query": "피스타치오"
+    },
+    {
+      "id": "E6",
+      "market": "FR",
+      "type": "lagged_correlation",
+      "month": null,
+      "text": "Corrélation décalée Japon (JP) → France (FR) : lag 6 mois, r = 0.35 sur 87 variations.",
+      "source_url": null,
+      "query": null
+    },
+    {
+      "id": "E7",
+      "market": "US",
+      "type": "lagged_correlation",
+      "month": null,
+      "text": "Corrélation décalée JP → US : non retenue (corrélation trop faible).",
+      "source_url": null,
+      "query": null
+    },
+    {
+      "id": "E8",
+      "market": "KR",
+      "type": "lagged_correlation",
+      "month": null,
+      "text": "Corrélation décalée JP → KR : non retenue (corrélation trop faible).",
+      "source_url": null,
+      "query": null
+    },
+    {
+      "id": "E9",
+      "market": "AE",
+      "type": "lagged_correlation",
+      "month": null,
+      "text": "Corrélation décalée JP → AE : non retenue (corrélation trop faible).",
+      "source_url": null,
+      "query": null
+    },
+    {
+      "id": "E10",
+      "market": null,
+      "type": "threshold_sensitivity",
+      "month": null,
+      "text": "Premier marché selon le seuil : 6 pts → JP ; 8 pts → JP ; 12 pts → JP. Meneur stable : oui.",
+      "source_url": null,
+      "query": null
+    }
+  ],
+  "limitations": [
+    "Chronologie de signaux de recherche Google Trends : aucune causalité, aucun volume, aucune vente.",
+    "Indices 0-100 normalisés séparément par pays : seules les dates sont comparées.",
+    "La normalisation Google Trends de l'export couvre jusqu'à 2026-10 : rétrospectif, pas strictement prospectif.",
+    "Signal dès le début de la fenêtre 2019 : le démarrage réel peut être antérieur.",
+    "Les requêtes diffèrent entre pays : comparaison à vérifier."
+  ],
+  "analysis": {
+    "llm_used": false,
+    "text": "Candidat meneur : Japon (JP), premier signal 2020-03, sans causalité démontrée. Japon (JP) : premier signal de hausse confirmé 2020-03. [E1] Émirats arabes unis (AE) : premier signal de hausse confirmé 2020-04. [E2] États-Unis (US) : premier signal de hausse confirmé 2021-01. [E3] France (FR) : premier signal de hausse confirmé 2024-04. [E4] Corée du Sud (KR) : premier signal de hausse confirmé 2024-08. [E5] Premier marché selon le seuil : 6 pts → JP ; 8 pts → JP ; 12 pts → JP. Meneur stable : oui. [E10] Limites : Chronologie de signaux de recherche Google Trends : aucune causalité, aucun volume, aucune vente.",
+    "reason": "use_llm=false"
+  }
+}
