@@ -1,0 +1,23 @@
+{
+  "schema_version": "sillage_agent2_m4_v1",
+  "as_of_month": "2026-10",
+  "n_topics": 147,
+  "gt150_sha256_check": "identique_apres_fin_de_ligne_CRLF",
+  "topics_with_2plus_markets": 143,
+  "topics_with_unique_lead_candidate": 97,
+  "topics_lead_stable_across_thresholds": 41,
+  "lead_candidate_by_market": {
+    "FR": 17,
+    "AE": 30,
+    "KR": 13,
+    "US": 18,
+    "JP": 19
+  },
+  "first_signal_lags_computed": 231,
+  "lagged_correlations_tested": 355,
+  "lagged_correlations_retained_r_ge_0_30": 177,
+  "rows_after_as_of_used_total": 0,
+  "causality_claimed_any": false,
+  "mean_compute_seconds_per_topic": 0.075,
+  "validation": "aucune vérité terrain de propagation : pas de précision ni de rappel calculés"
+}
