@@ -1,0 +1,50 @@
+{
+  "schema_version": "sillage_agent1_source_release_sha256_v1",
+  "release_date": "2026-12-02",
+  "scope": "Agent1 M1→M2→M3 FastAPI router; uses frozen original M2/M3 in project",
+  "m3_independent_test_status": "TEST23_FINAL_SCORED_ONCE_NO_REFIT",
+  "existing_repository_dependencies": [
+    "agent_v1/",
+    "M2/SILLAGE_M2_V4/",
+    "M2/integration_m1/",
+    "M3/release_final_20261202/",
+    "M3/persistance_v2/",
+    "M3/optimisation_v3/",
+    "M3/pretest_v31/"
+  ],
+  "required_local_nongit_artifacts": [
+    "GT150 master original csv",
+    "M2 V4.3 frozen model joblib"
+  ],
+  "file_sha256": {
+    ".env.example": "613cffd2cbdf5513e9a4d93e44f210ab951c08e8070e477f08a623934e668529",
+    ".gitattributes": "07a2f41719cd55762e837e3598cd3ba067bc207a7ec63a46b2d86f609dc50acd",
+    ".gitignore": "82f056505089ebb3791d87aa84e7483f0faa1936115629fee27c00324e78f549",
+    "README.md": "b817819da282e70920aa27a806423a78833a576f8061d355898444c9800ae80d",
+    "__init__.py": "31843126eef37451f1bb326a2203bbe84f525f702736b2fb65756e61338ec5fb",
+    "advice.py": "ea6c5a51a5f828277aa6ef51dba8f28c90d15afef53d0460ae42ddd869c5fd96",
+    "central_api_example.py": "3998d9d1b5974d5ebcc22bda8a314c3590c3a1766044c835c2eccf2ae6b4354b",
+    "deploy/.dockerignore.fragment": "968317d1b79b9676d52f2247ded6e3b68e0640cbdb39565d2883715755b476ba",
+    "deploy/Dockerfile": "73cdb7be5ab53dc26189b51e3d2ab1089eea88eda1a1649d67f14bee19e09bd0",
+    "deploy/docker-compose.yml": "0fa7db68df1096fb110084dc39c00b03a9b0fceb1fdd85717c65f228376c9e51",
+    "docs/ARCHITECTURE_ET_LIMITE.md": "fa9649025c677a4c73976f78966f42f5b61fb6c50d5ff05171513f199aed2617",
+    "docs/CHECKLIST_DEPLOIEMENT.md": "34d415812547f28b0d607947b47113bc0569e0a20eb429d50fed2015037bdcde",
+    "docs/CONTRAT_TECHNIQUE.md": "4ddf6e58e89cacdb5fbcdd3f1e787394f7c0ecbf20fe44cef9ff37e228f811e9",
+    "docs/OPENAPI_AGENT1_EXEMPLE.json": "c704a0a3b5f79faf431c7821e8fd1d829f114056d22fa06433fdd511874438a6",
+    "docs/PASSATION_TECH.md": "530e42402f894a747b057c3e81ea5ae15c080aa30e9f174e93f40dc1bb6fa3f6",
+    "docs/PROVENANCE_ET_SECURITE.md": "8e91cde7098cae6965d73e3f20f6a3fb556ea31d6466fe1e9dada3f6d5d41131",
+    "docs/PULL_REQUEST.txt": "23525c7791ac8f8df62eb199d23e32dc1df8755deb8c698421cd654d9c58575f",
+    "docs/RAPPORT_LIVRAISON_AGENT1.pdf": "75bd34d29c0e100daf4687d63be17e067c5cff13b02f35f97693b0bff79665da",
+    "docs/RAPPORT_LIVRAISON_AGENT1.tex": "f1748a0ec249e13877e038020e5985a6831fd652aeb4cbe3e98381e6a365491d",
+    "examples/requests.sh": "e382eb95fcc2d6d71e74a9e020be23391b823fc5056f8ff5f14b6a6778dab43c",
+    "m1_input.py": "1c2e69988b4881f3ac25a1d993384260186cfc750a1d89745b6a27697498af2a",
+    "models_runtime.py": "7ebf8939bcd0b04a32abc0592b84b181eac7856fb2ef86565017f26076e78a4a",
+    "requirements.txt": "12a3cb04771a32256981b9f2baa8675f72c12cfcfaee9ebd2abbdcd3eb3b97fd",
+    "router.py": "7cab6ec56ebba7f724576ec5f8d963570f9a149a51457947dd45de1ba451a165",
+    "scripts/preflight.py": "435813b427065328d00c2b1d9d83b419426f8eaf1f26aa6f11b52ae25acb00f7",
+    "scripts/verify_bundle.py": "8a04ef0415b8d6f15dd8e9cbc2d44eb6f1e1ab0d6a0dc8ca81ca97eb48eb6c4d",
+    "settings.py": "88d28420efab657e296777897c0b0211320962226771843e3b6bf794f66cd6e4",
+    "tests/test_agent1_api.py": "6f992031b51e3f5af45153f0e37b448a93cf2680595f2a9615848633ecb90f2c",
+    "tests/test_model_integrity.py": "f31f461e0c113ba15d35b5dee3019e5bdb2da480c1a913eb3082072f785ad2d3"
+  }
+}

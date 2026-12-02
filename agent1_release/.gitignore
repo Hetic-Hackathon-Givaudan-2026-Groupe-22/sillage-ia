@@ -1,0 +1,11 @@
+.env
+*.env.local
+*.log
+__pycache__/
+.pytest_cache/
+*.pyc
+*.joblib
+*.pt
+*.pkl
+local_secrets/
+local_data/
