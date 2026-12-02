@@ -1,0 +1,166 @@
+{
+  "status": "M3_PERSISTENCE_V2_REAL_GT150_VALIDATION_COMPLETE_TEST_UNOPENED",
+  "trained_on_real_data_only": true,
+  "synthetic_examples": 0,
+  "train_topics": 94,
+  "validation_topics": 30,
+  "train_windows_all_six_future_months": 16605,
+  "validation_windows_all_six_future_months": 744,
+  "n_train_quality_eligible": 8497,
+  "n_val_quality_eligible": 484,
+  "test_opened": false,
+  "m1_m2_as_training_features": false,
+  "model_m2_untouched": true,
+  "target_policy": {
+    "maintenance_ratio_of_median_last_3m": 0.8,
+    "minimum_reference_index": 5.0,
+    "six_month_condition": "maintained >=4 of 6 and >=1 of final 2",
+    "eligibility": "median last 6m >=5 and >=4 months with index >=3 over last12",
+    "labels_source": "NEXT SIX MONTHLY ACTUAL REAL GT150 OBSERVATIONS",
+    "proxy_not": "Not a certified business label or a claim that food trends last exactly six months"
+  },
+  "decision_thresholds_fixed_before_validation": {
+    "probably_fades_lte": 0.35,
+    "probably_persists_gte": 0.65
+  },
+  "chosen_candidate_index": 3,
+  "chosen_hyperparams": {
+    "width": 16,
+    "dropout": 0.2,
+    "lr": 0.0003
+  },
+  "best_epoch_selected_on_validation": 19,
+  "validation_development_NOT_independent": true,
+  "selected_model_weights_sha256": "d4e635542997ed62359f230e7777f55ff4f5510a374b91bd42f99e93f5d2d721",
+  "logistic_baseline_sha256": "772bdfcb48e06cc484bc639fe0ff85ca6b1af0ed129552cb101c6efe1af3e886",
+  "operational_decision_policy": "Conservative CNN+logistic agreement; quality gate; no calibrated probability",
+  "phase1_input_sha256": {
+    "phase1_manifest": "56ebda65e85e40ab8cabb29fa99a3d02e75f84b357ff736d635fa397acdf3c11",
+    "train_npz": "23ea55d5889148fce82ec6ae4731ba90e290a85ffc74f7e11a9ecb7da67dde17",
+    "train_meta": "a6b0201161b70a9dea8a8e44106be3172c062b3eb66f7ed31a3abf8df3f5a9a0",
+    "validation_npz": "a209ebc2c37ab257d01193b07ad68825f17028324dce15fc49f9d38293f7bc0c",
+    "validation_meta": "61ac80f5c09bcb86b1c54ab2f2d5a3a0bbd3f7b98c29f1c9758264174353af06"
+  },
+  "metrics_on_validation": {
+    "cnn": {
+      "n": 484,
+      "positives": 393,
+      "positive_prevalence": 0.811983,
+      "accuracy": 0.8016528925619835,
+      "balanced_accuracy": 0.7385286469255934,
+      "precision_persistence": 0.9090909090909091,
+      "recall_persistence": 0.8396946564885496,
+      "F1_persistence": 0.873015873015873,
+      "Brier_uncalibrated": 0.15291797975099602,
+      "roc_auc": 0.7857282666442972,
+      "confusion_matrix_truth_rows_0_1": [
+        [
+          58,
+          33
+        ],
+        [
+          63,
+          330
+        ]
+      ],
+      "trajectory_rule_accuracy": 0.8491735537190083,
+      "trajectory_rule_balanced_accuracy": 0.670679193579957,
+      "MAE_six_months_all_validation": 7.258374214172363,
+      "MAE_six_months_quality_eligible": 9.94612979888916,
+      "MAE_six_months_ma3_baseline": 8.063993453979492
+    },
+    "majority_baseline": {
+      "n": 484,
+      "positives": 393,
+      "positive_prevalence": 0.811983,
+      "accuracy": 0.8119834710743802,
+      "balanced_accuracy": 0.5,
+      "precision_persistence": 0.8119834710743802,
+      "recall_persistence": 1.0,
+      "F1_persistence": 0.8962371721778791,
+      "Brier_uncalibrated": 0.18801652892561985,
+      "roc_auc": 0.5,
+      "confusion_matrix_truth_rows_0_1": [
+        [
+          0,
+          91
+        ],
+        [
+          0,
+          393
+        ]
+      ]
+    },
+    "consensus_score": {
+      "n": 484,
+      "positives": 393,
+      "positive_prevalence": 0.811983,
+      "accuracy": 0.7871900826446281,
+      "balanced_accuracy": 0.7507339988256019,
+      "precision_persistence": 0.9190751445086706,
+      "recall_persistence": 0.8091603053435115,
+      "F1_persistence": 0.8606224627875507,
+      "Brier_uncalibrated": 0.1634393551820606,
+      "roc_auc": 0.8197578502922015,
+      "confusion_matrix_truth_rows_0_1": [
+        [
+          63,
+          28
+        ],
+        [
+          75,
+          318
+        ]
+      ]
+    },
+    "operational_gates": {
+      "n_all": 744,
+      "n_qa_abstention": 260,
+      "n_qa_eligible": 484,
+      "n_accepted": 239,
+      "n_review_uncertainty": 245,
+      "gate_policy": "CNN_and_logistic_concordance_at_fixed_0.35_0.65; quality-first",
+      "n_probable_persistence": 187,
+      "n_probable_essoufflement": 52,
+      "coverage_on_qa_eligible": 0.493801652892562,
+      "accepted_accuracy": 0.8870292887029289,
+      "accepted_balanced_accuracy": 0.8494304698623636
+    },
+    "logistic_baseline": {
+      "n": 484,
+      "positives": 393,
+      "positive_prevalence": 0.811983,
+      "accuracy": 0.7582644628099173,
+      "balanced_accuracy": 0.7624779800352319,
+      "precision_persistence": 0.9339622641509434,
+      "recall_persistence": 0.7557251908396947,
+      "F1_persistence": 0.8354430379746836,
+      "Brier_uncalibrated": 0.19447508934043506,
+      "roc_auc": 0.8064480049212873,
+      "confusion_matrix_truth_rows_0_1": [
+        [
+          70,
+          21
+        ],
+        [
+          96,
+          297
+        ]
+      ]
+    }
+  },
+  "persistence_binary_note": "score is not calibrated probability; no certainty/probabilities in final LLM text",
+  "duration_note": "Right-censored at 6 months; cannot infer beyond horizon",
+  "limits": [
+    "GT indices retrospectively normalized to full export period; prospectivity is approximate.",
+    "CNN candidate and epoch and final consensus policy reviewed using validation; no independent performance claims.",
+    "Concept-level disjoint: TRAIN94, VAL30; TEST23 never accessed.",
+    "The statistical persistence proxy is not business-validated trend durability.",
+    "No causal attribution, no sales inference, no proof of concept emergence from M1.",
+    "M2 V4.3 frozen and not a numerical input to CNN V2.",
+    "Do not claim production certification or pricing without licensing/privacy/security/independent testing."
+  ],
+  "created_utc": "2026-12-02T09:36:22.726061+00:00",
+  "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+  "logistic_baseline_portable_json_sha256": "df6477f61d1773105c37074fc1c4d5d9f5c20b69f5f829bfde4a0ce2fa6bda0c"
+}

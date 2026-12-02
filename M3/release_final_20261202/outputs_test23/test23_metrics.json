@@ -1,0 +1,179 @@
+{
+  "status": "TEST23_FINAL_SCORED_ONCE_NO_REFIT",
+  "created_utc": "2026-12-02T12:11:58.482041+00:00",
+  "n_test_topics": 23,
+  "n_test_series": 107,
+  "n_numeric_prediction_rows": 2782,
+  "n_persistence_windows": 642,
+  "freeze_sha256": "a9d42c8f84960a32541a6f984d6744511c58b2389e67929dde400313175cb534",
+  "blind_predictions_sha256": "34c0839589dac1844cc489db2f1ad73c8b6098315301e1184153ec0d4ef8f524",
+  "numeric": [
+    {
+      "horizon_months": 1,
+      "method": "CNN1D_V1",
+      "n": 1177,
+      "MAE": 6.310411524055094,
+      "RMSE": 12.05398954395838,
+      "BIAS": -1.547601438916699
+    },
+    {
+      "horizon_months": 1,
+      "method": "BASELINE_PRE_SPECIFIED",
+      "n": 1177,
+      "MAE": 6.3678844657434155,
+      "RMSE": 12.688443619113787,
+      "BIAS": 0.724723910722175
+    },
+    {
+      "horizon_months": 3,
+      "method": "CNN1D_V1",
+      "n": 963,
+      "MAE": 8.486006980425232,
+      "RMSE": 16.008829429245623,
+      "BIAS": -2.5985205889474767
+    },
+    {
+      "horizon_months": 3,
+      "method": "BASELINE_PRE_SPECIFIED",
+      "n": 963,
+      "MAE": 9.948425095280477,
+      "RMSE": 17.404508805883474,
+      "BIAS": 1.2388369855845274
+    },
+    {
+      "horizon_months": 6,
+      "method": "CNN1D_V1",
+      "n": 642,
+      "MAE": 7.506419547282258,
+      "RMSE": 13.125914442547831,
+      "BIAS": -1.7559710161778035
+    },
+    {
+      "horizon_months": 6,
+      "method": "BASELINE_PRE_SPECIFIED",
+      "n": 642,
+      "MAE": 8.263239891682243,
+      "RMSE": 15.66953311218007,
+      "BIAS": -5.839563843582554
+    }
+  ],
+  "numeric_delta_baseline_minus_v1": {
+    "1": 0.05747294168832173,
+    "3": 1.4624181148552449,
+    "6": 0.7568203443999852
+  },
+  "v3_primary": {
+    "n_all": 642,
+    "n_quality_eligible": 436,
+    "positive_prevalence_quality_eligible": 0.6880733944954128,
+    "n_abstention_quality": 206,
+    "n_review_uncertainty": 200,
+    "n_accepted": 236,
+    "n_pred_persistence": 156,
+    "n_pred_essoufflement": 80,
+    "coverage_quality_eligible": 0.5412844036697247,
+    "auc_quality_eligible": 0.8137254901960784,
+    "brier_uncalibrated_diagnostic": 0.15980844031678462,
+    "balanced_accuracy_quality_eligible_at_05_diagnostic": 0.7244607843137255,
+    "accuracy_accepted": 0.8347457627118644,
+    "balanced_accuracy_accepted": 0.8351756440281031,
+    "precision_persistence_accepted": 0.9358974358974359,
+    "precision_essoufflement_accepted": 0.6375,
+    "recall_fade_among_eligible": 0.375,
+    "confusion_matrix_truth_rows_fade_0_keep_1": [
+      [
+        51,
+        10
+      ],
+      [
+        29,
+        146
+      ]
+    ]
+  },
+  "v2_secondary": {
+    "n_all": 642,
+    "n_quality_eligible": 436,
+    "positive_prevalence_quality_eligible": 0.6880733944954128,
+    "n_abstention_quality": 206,
+    "n_review_uncertainty": 218,
+    "n_accepted": 218,
+    "n_pred_persistence": 92,
+    "n_pred_essoufflement": 126,
+    "coverage_quality_eligible": 0.5,
+    "auc_quality_eligible": 0.8409313725490196,
+    "brier_uncalibrated_diagnostic": 0.21226951818155765,
+    "balanced_accuracy_quality_eligible_at_05_diagnostic": 0.7175,
+    "accuracy_accepted": 0.8073394495412844,
+    "balanced_accuracy_accepted": 0.8347902097902098,
+    "precision_persistence_accepted": 0.9782608695652174,
+    "precision_essoufflement_accepted": 0.6825396825396826,
+    "recall_fade_among_eligible": 0.6323529411764706,
+    "confusion_matrix_truth_rows_fade_0_keep_1": [
+      [
+        86,
+        2
+      ],
+      [
+        40,
+        90
+      ]
+    ]
+  },
+  "v2_numerical_6m_mae": 7.90496468954591,
+  "v2_ma3_baseline_6m_mae": 9.102803713064699,
+  "concept_cluster_bootstrap": {
+    "coverage_quality_eligible": {
+      "CI95_low": 0.4744248810782241,
+      "CI95_high": 0.5978894458368142,
+      "bootstrap_replicates_defined": 1500
+    },
+    "accuracy_accepted": {
+      "CI95_low": 0.754578431372549,
+      "CI95_high": 0.9013837840203027,
+      "bootstrap_replicates_defined": 1500
+    },
+    "precision_persistence_accepted": {
+      "CI95_low": 0.8528464453265968,
+      "CI95_high": 0.9933581331684918,
+      "bootstrap_replicates_defined": 1500
+    },
+    "precision_essoufflement_accepted": {
+      "CI95_low": 0.5181863395225464,
+      "CI95_high": 0.7383559782608693,
+      "bootstrap_replicates_defined": 1500
+    },
+    "balanced_accuracy_accepted": {
+      "CI95_low": 0.7443230087842487,
+      "CI95_high": 0.9071025323961587,
+      "bootstrap_replicates_defined": 1500
+    }
+  },
+  "preregistered_exploratory_criteria": {
+    "numeric_horizons_improved_2_of_3": true,
+    "coverage_min_0_40": true,
+    "balanced_acc_accepted_min_0_80": true,
+    "precision_maintien_min_0_90": true,
+    "precision_essoufflement_min_0_80": false
+  },
+  "exploratory_all_criteria_met": false,
+  "model_weights_unchanged": true,
+  "comparison_caveats": {
+    "minimum_horizons_MAE_V1_better_than_baseline": 2,
+    "minimum_coverage_quality_eligible": 0.4,
+    "minimum_accepted_balanced_accuracy_if_two_classes": 0.8,
+    "minimum_precision_persistence_when_issued": 0.9,
+    "minimum_precision_fade_when_issued": 0.8
+  },
+  "scientific_limits": [
+    "GT150 historical points are retrospectively normalized and not real as-of snapshots",
+    "Outcomes are quantitative Google search persistence proxies and are not business labels",
+    "Repeated windows and country series are not independent; report concept-cluster intervals",
+    "The frozen historical M2 V4.3 outputs are NOT used as TEST23 as-of features because that would leak future information",
+    "The 23 test topics remain untouched until the explicitly authorized final run",
+    "The test may be consumed only once; never retune/retest on the same held-out topics"
+  ],
+  "human_decision_required": true,
+  "no_business_certification": true,
+  "no_retest_or_threshold_reselection_on_TEST23": true
+}

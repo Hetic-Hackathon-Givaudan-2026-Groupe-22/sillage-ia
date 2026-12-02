@@ -1,0 +1,105 @@
+{
+  "status": "M3_V31_DEV_VALIDATION_AUDIT_REAL_GT150_NO_REFIT",
+  "n_topics": 30,
+  "overall": {
+    "n_all": 744,
+    "n_quality_eligible": 484,
+    "n_accepted": 291,
+    "coverage_quality_eligible": 0.6012396694214877,
+    "n_pred_persist": 237,
+    "n_pred_fade": 54,
+    "precision_pred_persist": 0.9746835443037974,
+    "precision_pred_fade": 0.6851851851851852,
+    "auc_quality_eligible": 0.8542068618404497,
+    "brier_quality_eligible_uncalibrated": 0.11103127333031167
+  },
+  "per_market": [
+    {
+      "market": "AE",
+      "n_all": 174,
+      "n_quality_eligible": 96,
+      "n_accepted": 56,
+      "coverage_quality_eligible": 0.5833333333333334,
+      "n_pred_persist": 48,
+      "n_pred_fade": 8,
+      "precision_pred_persist": 0.9583333333333334,
+      "precision_pred_fade": 0.75,
+      "auc_quality_eligible": 0.8510452961672473,
+      "brier_quality_eligible_uncalibrated": 0.08744516176771995
+    },
+    {
+      "market": "FR",
+      "n_all": 150,
+      "n_quality_eligible": 93,
+      "n_accepted": 61,
+      "coverage_quality_eligible": 0.6559139784946236,
+      "n_pred_persist": 52,
+      "n_pred_fade": 9,
+      "precision_pred_persist": 1.0,
+      "precision_pred_fade": 0.5555555555555556,
+      "auc_quality_eligible": 0.9079822616407983,
+      "brier_quality_eligible_uncalibrated": 0.08301341268623638
+    },
+    {
+      "market": "JP",
+      "n_all": 138,
+      "n_quality_eligible": 90,
+      "n_accepted": 47,
+      "coverage_quality_eligible": 0.5222222222222223,
+      "n_pred_persist": 30,
+      "n_pred_fade": 17,
+      "precision_pred_persist": 0.9666666666666667,
+      "precision_pred_fade": 0.5882352941176471,
+      "auc_quality_eligible": 0.8271428571428572,
+      "brier_quality_eligible_uncalibrated": 0.13809258878292374
+    },
+    {
+      "market": "KR",
+      "n_all": 138,
+      "n_quality_eligible": 84,
+      "n_accepted": 31,
+      "coverage_quality_eligible": 0.36904761904761907,
+      "n_pred_persist": 28,
+      "n_pred_fade": 3,
+      "precision_pred_persist": 0.9285714285714286,
+      "precision_pred_fade": 1.0,
+      "auc_quality_eligible": 0.7790626902008521,
+      "brier_quality_eligible_uncalibrated": 0.21640692258696367
+    },
+    {
+      "market": "US",
+      "n_all": 144,
+      "n_quality_eligible": 121,
+      "n_accepted": 96,
+      "coverage_quality_eligible": 0.7933884297520661,
+      "n_pred_persist": 79,
+      "n_pred_fade": 17,
+      "precision_pred_persist": 0.9873417721518988,
+      "precision_pred_fade": 0.7647058823529411,
+      "auc_quality_eligible": 0.9283018867924528,
+      "brier_quality_eligible_uncalibrated": 0.057997015657699776
+    }
+  ],
+  "confidence_calibrated": false,
+  "ece_descriptive_against_PROXY_NOT_CALIBRATION_CERTIFICATE": 0.04015255378443989,
+  "cluster_bootstrap_descriptive": {
+    "fade_precision_95pct_cluster_bootstrap": [
+      0.5285539215686275,
+      0.8382955536181342
+    ],
+    "coverage_95pct_cluster_bootstrap": [
+      0.5251572048795451,
+      0.6668088182837342
+    ],
+    "resampling_unit": "topic_id",
+    "n_resamples": 500,
+    "warning": "Descriptive CI on repeatedly inspected development validation, not independent generalization evidence"
+  },
+  "warnings": [
+    "Only previously inspected VAL30, NOT independent TEST",
+    "Proxy labels derive from GT search relative index, not business durability",
+    "Repeated overlapping windows and uneven market/topic coverage",
+    "Country-normalization retrospective; no genuine prospective as-of snapshots",
+    "No synthetic data or test targets used"
+  ]
+}

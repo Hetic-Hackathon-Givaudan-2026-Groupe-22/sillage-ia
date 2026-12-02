@@ -1,0 +1,2028 @@
+[
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "dalgona_coffee",
+    "country_iso2": "AE",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "ABSTENTION_QUALITE",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": true,
+    "rag_sentence_fr": "Le signal observé est insuffisant pour proposer une conclusion de persistance.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.385956,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 0.5,
+    "v2_trajectory_rule_computed": false,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_reference_2014_2026_dalgona_coffee_AE",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=AE&q=dalgona%20coffee",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-02-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "buzz",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "ABSTENTION_QUALITE",
+      "v2_trajectory_rule": false,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 0,
+      "v3_raw_status": "ABSTENTION_QUALITE",
+      "v3_secure_status": "ABSTENTION_QUALITE",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 0.0
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 0.0
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 0.0
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 0.35
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 0.38
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 0.34
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 0.42
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 0.47
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 0.5
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "dalgona_coffee",
+    "country_iso2": "JP",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "ABSTENTION_QUALITE",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": true,
+    "rag_sentence_fr": "Le signal observé est insuffisant pour proposer une conclusion de persistance.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.500147,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 0.1,
+    "v2_trajectory_rule_computed": false,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_reference_2014_2026_dalgona_coffee_JP",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=JP&q=dalgona%20coffee",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-02-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "buzz",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "ABSTENTION_QUALITE",
+      "v2_trajectory_rule": false,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 0,
+      "v3_raw_status": "ABSTENTION_QUALITE",
+      "v3_secure_status": "ABSTENTION_QUALITE",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 0.22
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 0.0
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 0.0
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 0.16
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 0.21
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 0.16
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 0.18
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 0.15
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 0.1
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "dalgona_coffee",
+    "country_iso2": "KR",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "ABSTENTION_QUALITE",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": true,
+    "rag_sentence_fr": "Le signal observé est insuffisant pour proposer une conclusion de persistance.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.447275,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 0.39,
+    "v2_trajectory_rule_computed": false,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_reference_2014_2026_dalgona_coffee_KR",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=KR&q=dalgona%20coffee",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-02-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "buzz",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "ABSTENTION_QUALITE",
+      "v2_trajectory_rule": false,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 0,
+      "v3_raw_status": "ABSTENTION_QUALITE",
+      "v3_secure_status": "ABSTENTION_QUALITE",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 0.0
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 0.0
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 0.11
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 0.04
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 0.12
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 0.17
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 0.33
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 0.45
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 0.5
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "dalgona_coffee",
+    "country_iso2": "US",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "ABSTENTION_QUALITE",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": true,
+    "rag_sentence_fr": "Le signal observé est insuffisant pour proposer une conclusion de persistance.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.374121,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 0.66,
+    "v2_trajectory_rule_computed": false,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_reference_2014_2026_dalgona_coffee_US",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=US&q=dalgona%20coffee",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-02-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "buzz",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "ABSTENTION_QUALITE",
+      "v2_trajectory_rule": false,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 0,
+      "v3_raw_status": "ABSTENTION_QUALITE",
+      "v3_secure_status": "ABSTENTION_QUALITE",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 0.91
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 0.73
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 0.56
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 0.98
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 1.01
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 1.0
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 1.11
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 1.17
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 1.22
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "dubai_chocolate",
+    "country_iso2": "AE",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "REVUE_M2_NON_VALIDEE",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": true,
+    "rag_sentence_fr": "La classification M2 requiert une revue ; aucune conclusion de persistance ne doit être présentée comme décision métier.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.938344,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 2.16,
+    "v2_trajectory_rule_computed": true,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_reference_2014_2026_dubai_chocolate_AE",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=AE&q=dubai%20chocolate",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-01-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "buzz",
+        "operational_gate": "REVUE_AMBIGUITE",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "REVUE_M2_NON_VALIDEE",
+      "v2_trajectory_rule": true,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 6,
+      "v3_raw_status": "PERSISTANCE_PROBABLE",
+      "v3_secure_status": "REVUE_M2_NON_VALIDEE",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 35.09
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 32.99
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 26.27
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 33.4
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 36.39
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 36.84
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 35.09
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 32.21
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 28.43
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "dubai_chocolate",
+    "country_iso2": "FR",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "REVUE_M2_NON_VALIDEE",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": true,
+    "rag_sentence_fr": "La classification M2 requiert une revue ; aucune conclusion de persistance ne doit être présentée comme décision métier.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.772228,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 0.01,
+    "v2_trajectory_rule_computed": true,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_reference_2014_2026_dubai_chocolate_FR",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=FR&q=dubai%20chocolate",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-01-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "buzz",
+        "operational_gate": "REVUE_AMBIGUITE",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "REVUE_M2_NON_VALIDEE",
+      "v2_trajectory_rule": true,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 6,
+      "v3_raw_status": "REVUE_INCERTITUDE",
+      "v3_secure_status": "REVUE_M2_NON_VALIDEE",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 8.75
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 14.77
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 21.65
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 8.11
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 10.74
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 14.6
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 18.95
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 21.77
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 21.64
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "dubai_chocolate",
+    "country_iso2": "JP",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "REVUE_M2_NON_VALIDEE",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": true,
+    "rag_sentence_fr": "La classification M2 requiert une revue ; aucune conclusion de persistance ne doit être présentée comme décision métier.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.871481,
+    "score_is_calibrated": false,
+    "warnings": [
+      "V1_V2_M6_DISAGREEMENT_GE10_INDEX_PTS_DIAGNOSTIC_ONLY"
+    ],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 17.27,
+    "v2_trajectory_rule_computed": true,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_reference_2014_2026_dubai_chocolate_JP",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=JP&q=dubai%20chocolate",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-01-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "buzz",
+        "operational_gate": "REVUE_AMBIGUITE",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "REVUE_M2_NON_VALIDEE",
+      "v2_trajectory_rule": true,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 6,
+      "v3_raw_status": "REVUE_INCERTITUDE",
+      "v3_secure_status": "REVUE_M2_NON_VALIDEE",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 24.41
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 39.32
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 53.1
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 30.9
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 39.12
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 44.14
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 45.32
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 42.7
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 35.83
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "dubai_chocolate",
+    "country_iso2": "KR",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "REVUE_M2_NON_VALIDEE",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": true,
+    "rag_sentence_fr": "La classification M2 requiert une revue ; aucune conclusion de persistance ne doit être présentée comme décision métier.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.897884,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 3.25,
+    "v2_trajectory_rule_computed": true,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_reference_2014_2026_dubai_chocolate_KR",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=KR&q=dubai%20chocolate",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-01-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "buzz",
+        "operational_gate": "REVUE_AMBIGUITE",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "REVUE_M2_NON_VALIDEE",
+      "v2_trajectory_rule": true,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 6,
+      "v3_raw_status": "REVUE_INCERTITUDE",
+      "v3_secure_status": "REVUE_M2_NON_VALIDEE",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 9.37
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 33.62
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 29.73
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 25.83
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 32.86
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 36.68
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 36.86
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 33.47
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 26.48
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "matcha",
+    "country_iso2": "AE",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "REVUE_INCERTITUDE",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": true,
+    "rag_sentence_fr": "La persistance reste incertaine ; une analyse complémentaire est nécessaire.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.667516,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 2.03,
+    "v2_trajectory_rule_computed": true,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_reference_2014_2026_matcha_AE",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=AE&q=matcha",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-05-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "tendance",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "REVUE_INCERTITUDE",
+      "v2_trajectory_rule": true,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 6,
+      "v3_raw_status": "REVUE_INCERTITUDE",
+      "v3_secure_status": "REVUE_INCERTITUDE",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 57.89
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 60.35
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 70.39
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 64.67
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 61.63
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 61.43
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 64.21
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 68.15
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 72.42
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "matcha",
+    "country_iso2": "FR",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "MAINTIEN_RELATIF_PROBABLE_6M",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": false,
+    "rag_sentence_fr": "Les signaux disponibles favorisent le maintien relatif de l’intérêt de recherche sur un horizon de six mois, sans garantie de durée ni de succès commercial.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.958566,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 5.38,
+    "v2_trajectory_rule_computed": true,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_reference_2014_2026_matcha_FR",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=FR&q=matcha",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-05-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "tendance",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "PERSISTANCE_PROBABLE",
+      "v2_trajectory_rule": true,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 6,
+      "v3_raw_status": "PERSISTANCE_PROBABLE",
+      "v3_secure_status": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 72.36
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 69.97
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 80.32
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 75.77
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 74.89
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 76.07
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 79.3
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 82.97
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 85.7
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "matcha",
+    "country_iso2": "JP",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "MAINTIEN_RELATIF_PROBABLE_6M",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": false,
+    "rag_sentence_fr": "Les signaux disponibles favorisent le maintien relatif de l’intérêt de recherche sur un horizon de six mois, sans garantie de durée ni de succès commercial.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.958485,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 9.93,
+    "v2_trajectory_rule_computed": true,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_reference_2014_2026_matcha_JP",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=JP&q=matcha",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-05-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "tendance",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "PERSISTANCE_PROBABLE",
+      "v2_trajectory_rule": true,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 6,
+      "v3_raw_status": "PERSISTANCE_PROBABLE",
+      "v3_secure_status": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 73.99
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 63.35
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 86.62
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 64.42
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 66.31
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 69.31
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 72.96
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 75.96
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 76.69
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "matcha",
+    "country_iso2": "KR",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "RISQUE_ESSOUFFLEMENT_A_VERIFIER",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": true,
+    "rag_sentence_fr": "Le modèle signale un risque d’essoufflement de l’intérêt de recherche sur six mois. Une vérification humaine et documentaire est nécessaire.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.263875,
+    "score_is_calibrated": false,
+    "warnings": [
+      "V1_V2_M6_DISAGREEMENT_GE10_INDEX_PTS_DIAGNOSTIC_ONLY",
+      "V2_UNCERTAIN_V3_DIRECTIONAL"
+    ],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 15.04,
+    "v2_trajectory_rule_computed": false,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_reference_2014_2026_matcha_KR",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=KR&q=matcha",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-05-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "tendance",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "REVUE_INCERTITUDE",
+      "v2_trajectory_rule": false,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 0,
+      "v3_raw_status": "ESSOUFFLEMENT_PROBABLE",
+      "v3_secure_status": "RISQUE_ESSOUFFLEMENT_A_VERIFIER",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 22.04
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 48.78
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 46.23
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 58.89
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 59.66
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 60.31
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 60.83
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 61.14
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 61.27
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "matcha",
+    "country_iso2": "US",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "MAINTIEN_RELATIF_PROBABLE_6M",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": false,
+    "rag_sentence_fr": "Les signaux disponibles favorisent le maintien relatif de l’intérêt de recherche sur un horizon de six mois, sans garantie de durée ni de succès commercial.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.925594,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 6.28,
+    "v2_trajectory_rule_computed": true,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_reference_2014_2026_matcha_US",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2014-01-01%202026-10-31&geo=US&q=matcha",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-05-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "tendance",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "PERSISTANCE_PROBABLE",
+      "v2_trajectory_rule": true,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 6,
+      "v3_raw_status": "PERSISTANCE_PROBABLE",
+      "v3_secure_status": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 63.52
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 71.97
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 94.89
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 70.33
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 70.43
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 73.08
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 78.37
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 84.59
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 88.61
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "pistachio",
+    "country_iso2": "AE",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "REVUE_INCERTITUDE",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": true,
+    "rag_sentence_fr": "La persistance reste incertaine ; une analyse complémentaire est nécessaire.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.523527,
+    "score_is_calibrated": false,
+    "warnings": [
+      "V2_CLASSIFIER_VS_V2_TRAJECTORY",
+      "V2_DIRECTIONAL_V3_UNCERTAIN"
+    ],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 6.62,
+    "v2_trajectory_rule_computed": true,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_pistachio_AE_20261112_001",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=AE&q=%D9%81%D8%B3%D8%AA%D9%82%20%D8%AD%D9%84%D8%A8%D9%8A",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-02-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "tendance",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "ESSOUFFLEMENT_PROBABLE",
+      "v2_trajectory_rule": true,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 6,
+      "v3_raw_status": "REVUE_INCERTITUDE",
+      "v3_secure_status": "REVUE_INCERTITUDE",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 34.6
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 40.32
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 32.31
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 46.2
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 43.98
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 41.52
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 39.89
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 38.84
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 38.93
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "pistachio",
+    "country_iso2": "FR",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "MAINTIEN_RELATIF_PROBABLE_6M",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": false,
+    "rag_sentence_fr": "Les signaux disponibles favorisent le maintien relatif de l’intérêt de recherche sur un horizon de six mois, sans garantie de durée ni de succès commercial.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.967524,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 2.68,
+    "v2_trajectory_rule_computed": true,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_pistachio_FR_20261112_001",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=FR&q=pistache",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-02-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "tendance",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "PERSISTANCE_PROBABLE",
+      "v2_trajectory_rule": true,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 6,
+      "v3_raw_status": "PERSISTANCE_PROBABLE",
+      "v3_secure_status": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 41.92
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 49.62
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 49.18
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 45.18
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 47.65
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 50.3
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 52.4
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 53.06
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 51.86
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "pistachio",
+    "country_iso2": "JP",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "MAINTIEN_RELATIF_PROBABLE_6M",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": false,
+    "rag_sentence_fr": "Les signaux disponibles favorisent le maintien relatif de l’intérêt de recherche sur un horizon de six mois, sans garantie de durée ni de succès commercial.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.983879,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 4.52,
+    "v2_trajectory_rule_computed": true,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_pistachio_JP_20261112_001",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=JP&q=%E3%83%94%E3%82%B9%E3%82%BF%E3%83%81%E3%82%AA",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-02-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "tendance",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "PERSISTANCE_PROBABLE",
+      "v2_trajectory_rule": true,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 6,
+      "v3_raw_status": "PERSISTANCE_PROBABLE",
+      "v3_secure_status": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 28.74
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 34.27
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 28.5
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 29.99
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 32.47
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 34.51
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 35.45
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 34.86
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 33.02
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "pistachio",
+    "country_iso2": "KR",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "MAINTIEN_RELATIF_PROBABLE_6M",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": false,
+    "rag_sentence_fr": "Les signaux disponibles favorisent le maintien relatif de l’intérêt de recherche sur un horizon de six mois, sans garantie de durée ni de succès commercial.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.936856,
+    "score_is_calibrated": false,
+    "warnings": [
+      "V2_UNCERTAIN_V3_DIRECTIONAL"
+    ],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 8.13,
+    "v2_trajectory_rule_computed": true,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_pistachio_KR_20261112_001",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=KR&q=%ED%94%BC%EC%8A%A4%ED%83%80%EC%B9%98%EC%98%A4",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-02-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "tendance",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "REVUE_INCERTITUDE",
+      "v2_trajectory_rule": true,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 6,
+      "v3_raw_status": "PERSISTANCE_PROBABLE",
+      "v3_secure_status": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 11.52
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 31.98
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 10.1
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 21.22
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 25.29
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 26.86
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 25.87
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 22.82
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 18.23
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  },
+  {
+    "schema_version": "sillage_agent_decision_support_v31_20261202",
+    "topic_id": "pistachio",
+    "country_iso2": "US",
+    "as_of_month": "2026-10",
+    "forecast_horizon_months": 6,
+    "decision_final": "MAINTIEN_RELATIF_PROBABLE_6M",
+    "decision_type": "AIDE_A_LA_DECISION_HUMAINE",
+    "decision_taken_by_model": false,
+    "human_decision_required": true,
+    "review_required_before_business_action": true,
+    "additional_model_review_required": false,
+    "rag_sentence_fr": "Les signaux disponibles favorisent le maintien relatif de l’intérêt de recherche sur un horizon de six mois, sans garantie de durée ni de succès commercial.",
+    "metric": "INTERET_RELATIF_RECHERCHE_GOOGLE_TRENDS_0_100",
+    "commercial_durability_claim": false,
+    "duration_exact_months_known": false,
+    "score_v3_uncalibrated": 0.980222,
+    "score_is_calibrated": false,
+    "warnings": [],
+    "diagnostic_v1_vs_v2_m_plus_6_abs_index_points": 2.25,
+    "v2_trajectory_rule_computed": true,
+    "provenance": {
+      "gt150_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+      "m2_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+      "v3_model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+      "gt_normalization_scope": "gt_pistachio_US_20261112_001",
+      "observed_source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=US&q=pistachio",
+      "last_observation_month": "2026-10"
+    },
+    "documentary_rag": {
+      "status": "NOT_YET_RETRIEVED",
+      "retrieved_documents": [],
+      "documentary_evidence_must_be_verified_separately": true,
+      "no_documentary_evidence_inferred_from_model": true
+    },
+    "model_history": {
+      "m1": {
+        "last_detection_date": "2026-02-01",
+        "historical_detection_only": true
+      },
+      "m2": {
+        "classification_global": "tendance",
+        "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+        "m2_as_of_month": "2026-10",
+        "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+      },
+      "v2_status": "PERSISTANCE_PROBABLE",
+      "v2_trajectory_rule": true,
+      "v2_experimental_trajectory_duration_censored_at_6_NOT_REAL_TREND_LIFESPAN": 6,
+      "v3_raw_status": "PERSISTANCE_PROBABLE",
+      "v3_secure_status": "MAINTIEN_RELATIF_PROBABLE_6M",
+      "cnn_v1_forecasts": {
+        "M_plus_1": {
+          "month": "2026-11",
+          "index": 64.33
+        },
+        "M_plus_3": {
+          "month": "2027-01",
+          "index": 74.78
+        },
+        "M_plus_6": {
+          "month": "2027-04",
+          "index": 75.56
+        }
+      },
+      "cnn_v2_exploratory_trajectory": [
+        {
+          "horizon_months": 1,
+          "month": "2026-11",
+          "index": 63.37
+        },
+        {
+          "horizon_months": 2,
+          "month": "2026-12",
+          "index": 66.47
+        },
+        {
+          "horizon_months": 3,
+          "month": "2027-01",
+          "index": 69.96
+        },
+        {
+          "horizon_months": 4,
+          "month": "2027-02",
+          "index": 72.89
+        },
+        {
+          "horizon_months": 5,
+          "month": "2027-03",
+          "index": 74.3
+        },
+        {
+          "horizon_months": 6,
+          "month": "2027-04",
+          "index": 73.31
+        }
+      ]
+    },
+    "human_review_guide": [
+      "Vérifier la qualité, les ambiguïtés et les écarts entre prévisions.",
+      "Consulter des sources documentaires datées et vérifiables via le RAG.",
+      "Examiner la réalité du marché, les ventes et les contraintes produit si disponibles.",
+      "La décision commerciale reste à une personne responsable."
+    ],
+    "prohibited_inferences": [
+      "durée exacte de la tendance",
+      "certitude commerciale",
+      "prévision de chiffre d’affaires",
+      "probabilité calibrée",
+      "causalité ou justification documentaire non retrouvée"
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+# Keep documentary corpora out of public Git until reuse rights verified.
+document_sources.jsonl
+!DOC_SCHEMA_EXEMPLE.json

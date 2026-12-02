@@ -1,0 +1,81 @@
+{
+  "status": "M3_PHASE1_BUILD_COMPLETE_TEST_UNOPENED",
+  "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+  "source_index_sha256": "4c4145f04b22d9fb24b9f94e1df00ba85835c92105d023c5fc4095b174deb718",
+  "n_observations": 59784,
+  "n_topics": 147,
+  "n_series": 636,
+  "topics_per_split": {
+    "TRAIN_UNLABELED": 94,
+    "VALIDATION_HISTORICAL_LABELS": 30,
+    "TEST_UNLABELED": 23
+  },
+  "min_months_per_series": 94,
+  "max_months_per_series": 94,
+  "first_month": "2019-01",
+  "last_month": "2026-10",
+  "source_status": "TECHNICAL_PASS_NOT_BUSINESS_VALIDATED",
+  "model_m2_used": false,
+  "warning_normalization": "Google Trends retrospectif : export normalise sur fenetre incluant potentiellement le futur; ce backtest n est pas une validation prospective parfaite.",
+  "warning_splits": "Les 30 topics de VALIDATION ont des labels historiques non independants de M2 ; M3 utilise uniquement les cibles quantitatives GT150, jamais ces labels.",
+  "warning_data": "TECH_PASS n est pas une validation metier ni un volume de ventes.",
+  "created_utc": "2026-12-02T08:29:25.507380+00:00",
+  "window_months": 24,
+  "horizons_months": [
+    1,
+    3,
+    6
+  ],
+  "period_bounds": {
+    "train_targets_end": "2024-10",
+    "validation_asof_start": "2024-11",
+    "validation_targets_end": "2025-10",
+    "test_asof_start": "2025-11",
+    "test_targets_end": "2026-10"
+  },
+  "datasets": {
+    "train": {
+      "n_windows": 53055,
+      "n_topics": 94,
+      "n_series": 405,
+      "per_horizon": {
+        "1": 18630,
+        "3": 17820,
+        "6": 16605
+      },
+      "first_asof": "2020-12",
+      "last_asof": "2024-09",
+      "first_target": "2021-01",
+      "last_target": "2024-10"
+    },
+    "validation": {
+      "n_windows": 3224,
+      "n_topics": 30,
+      "n_series": 124,
+      "per_horizon": {
+        "1": 1364,
+        "3": 1116,
+        "6": 744
+      },
+      "first_asof": "2024-11",
+      "last_asof": "2025-09",
+      "first_target": "2024-12",
+      "last_target": "2025-10"
+    }
+  },
+  "test_reserved_only_counts_by_horizon": {
+    "1": 1177,
+    "3": 963,
+    "6": 642
+  },
+  "excluded_window_counts": {
+    "missing_history": 0,
+    "outside_predefined_partitions": 70047
+  },
+  "test_labels_exported": false,
+  "test_predictions_computed": false,
+  "m2_v43_used_as_historical_feature": false,
+  "m1_event_features_used_in_training": false,
+  "no_model_trained": true,
+  "next_step": "Evaluer les baselines sur validation avant CNN; ne pas ouvrir TEST avant gel de modele."
+}

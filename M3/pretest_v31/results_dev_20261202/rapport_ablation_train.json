@@ -1,0 +1,66 @@
+{
+  "status": "TRAIN_94_REAL_GROUPCV_M2_INSPIRED_ASOF_ABLATION_ONLY",
+  "train_concepts_total": 94,
+  "train_quality_eligible_windows": 8497,
+  "train_quality_eligible_topics": 72,
+  "validation30_inspected_in_ablation": false,
+  "test23_opened": false,
+  "m2_frozen_model_called": false,
+  "m2_historical_classifier_injected": false,
+  "synthetic_samples_used": 0,
+  "model_v3_weights_changed": false,
+  "feature_engineering": "12 additional trend-shape proxies computed strictly from preceding 24 relative GT months",
+  "cv": "4-fold stratified grouped by topic; seeds [42, 2026]",
+  "selection": "NOT SELECTED. Interpret as TRAIN-only feature ablation; no new model frozen.",
+  "results": [
+    {
+      "seed": 42,
+      "configuration": "V3_ASOF_BASE",
+      "n_train_quality_eligible": 8497,
+      "n_train_concepts_quality_eligible": 72,
+      "auc_oof_train": 0.8716482029021413,
+      "brier_oof_train_uncalibrated": 0.10066338303785285,
+      "coverage_oof_train": 0.6325762033658938,
+      "precision_pred_persistence_oof_train": 0.96191282268303,
+      "precision_pred_fade_oof_train": 0.810477657935285,
+      "balanced_accuracy_accepted_oof_train": 0.85934926102307
+    },
+    {
+      "seed": 42,
+      "configuration": "V3_PLUS_M2_PROXY_ASOF",
+      "n_train_quality_eligible": 8497,
+      "n_train_concepts_quality_eligible": 72,
+      "auc_oof_train": 0.8772160556659612,
+      "brier_oof_train_uncalibrated": 0.0985053271080848,
+      "coverage_oof_train": 0.6319877603860186,
+      "precision_pred_persistence_oof_train": 0.9620360551431602,
+      "precision_pred_fade_oof_train": 0.8213740458015267,
+      "balanced_accuracy_accepted_oof_train": 0.8626018036683041
+    },
+    {
+      "seed": 2026,
+      "configuration": "V3_ASOF_BASE",
+      "n_train_quality_eligible": 8497,
+      "n_train_concepts_quality_eligible": 72,
+      "auc_oof_train": 0.8761552643720255,
+      "brier_oof_train_uncalibrated": 0.0989934105366993,
+      "coverage_oof_train": 0.6296339884665176,
+      "precision_pred_persistence_oof_train": 0.9637603922404605,
+      "precision_pred_fade_oof_train": 0.8103186646433991,
+      "balanced_accuracy_accepted_oof_train": 0.865808931436622
+    },
+    {
+      "seed": 2026,
+      "configuration": "V3_PLUS_M2_PROXY_ASOF",
+      "n_train_quality_eligible": 8497,
+      "n_train_concepts_quality_eligible": 72,
+      "auc_oof_train": 0.8743324949689159,
+      "brier_oof_train_uncalibrated": 0.0981919406919643,
+      "coverage_oof_train": 0.6321054489819936,
+      "precision_pred_persistence_oof_train": 0.96274217585693,
+      "precision_pred_fade_oof_train": 0.814540059347181,
+      "balanced_accuracy_accepted_oof_train": 0.8656941090729242
+    }
+  ],
+  "warning": "GT normalization retrospective. Do NOT report as independent business accuracy; TRAIN group-CV estimates can overstate performance."
+}

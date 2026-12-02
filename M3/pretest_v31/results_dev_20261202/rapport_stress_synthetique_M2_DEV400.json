@@ -1,0 +1,109 @@
+{
+  "status": "M3_V31_OPTIONAL_SYNTHETIC_M2_DEV400_STRESS_ONLY",
+  "n_dev400_topics": 400,
+  "n_dev400_country_series": 1722,
+  "n_ambiguous_family_topics": 40,
+  "synthetic_futures_read": false,
+  "synthetic_labels_read": false,
+  "synthetic_RESERVE200_opened": false,
+  "real_TEST23_opened": false,
+  "model_training": false,
+  "real_world_accuracy_claim": false,
+  "scenario_summary": [
+    {
+      "scenario_family": "ambig_divergence_pays",
+      "n_topic_country_rows": 60,
+      "n_topics": 13,
+      "abstention_quality": 9,
+      "review_uncertainty": 10,
+      "directional_persist": 40,
+      "directional_fade": 1,
+      "fraction_withheld_from_direction": 0.31666666666666665
+    },
+    {
+      "scenario_family": "ambig_saisonnier",
+      "n_topic_country_rows": 61,
+      "n_topics": 14,
+      "abstention_quality": 0,
+      "review_uncertainty": 25,
+      "directional_persist": 18,
+      "directional_fade": 18,
+      "fraction_withheld_from_direction": 0.4098360655737705
+    },
+    {
+      "scenario_family": "ambig_signal_faible",
+      "n_topic_country_rows": 60,
+      "n_topics": 13,
+      "abstention_quality": 60,
+      "review_uncertainty": 0,
+      "directional_persist": 0,
+      "directional_fade": 0,
+      "fraction_withheld_from_direction": 1.0
+    },
+    {
+      "scenario_family": "buzz_pic_chute",
+      "n_topic_country_rows": 250,
+      "n_topics": 60,
+      "abstention_quality": 99,
+      "review_uncertainty": 91,
+      "directional_persist": 45,
+      "directional_fade": 15,
+      "fraction_withheld_from_direction": 0.76
+    },
+    {
+      "scenario_family": "buzz_rebonds_declin",
+      "n_topic_country_rows": 261,
+      "n_topics": 60,
+      "abstention_quality": 114,
+      "review_uncertainty": 101,
+      "directional_persist": 34,
+      "directional_fade": 12,
+      "fraction_withheld_from_direction": 0.8237547892720306
+    },
+    {
+      "scenario_family": "buzz_repli_lent",
+      "n_topic_country_rows": 266,
+      "n_topics": 60,
+      "abstention_quality": 61,
+      "review_uncertainty": 71,
+      "directional_persist": 129,
+      "directional_fade": 5,
+      "fraction_withheld_from_direction": 0.49624060150375937
+    },
+    {
+      "scenario_family": "tendance_pic_socle",
+      "n_topic_country_rows": 258,
+      "n_topics": 60,
+      "abstention_quality": 0,
+      "review_uncertainty": 6,
+      "directional_persist": 252,
+      "directional_fade": 0,
+      "fraction_withheld_from_direction": 0.023255813953488372
+    },
+    {
+      "scenario_family": "tendance_plateau",
+      "n_topic_country_rows": 253,
+      "n_topics": 60,
+      "abstention_quality": 0,
+      "review_uncertainty": 21,
+      "directional_persist": 231,
+      "directional_fade": 1,
+      "fraction_withheld_from_direction": 0.08300395256916997
+    },
+    {
+      "scenario_family": "tendance_progressive",
+      "n_topic_country_rows": 253,
+      "n_topics": 60,
+      "abstention_quality": 0,
+      "review_uncertainty": 8,
+      "directional_persist": 244,
+      "directional_fade": 1,
+      "fraction_withheld_from_direction": 0.03162055335968379
+    }
+  ],
+  "notes": [
+    "DEV400 is not a real-world validation sample",
+    "Raw V3 scores are not calibrated and are not business probabilities",
+    "This only checks abstention/review under artificial patterns and may show domain shift"
+  ]
+}

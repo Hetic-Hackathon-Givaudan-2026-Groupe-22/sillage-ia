@@ -1,0 +1,31 @@
+{
+  "status": "M3_V31_ADVISORY_CONTRACT_BUILT_NO_MODEL_REFIT_NO_TEST",
+  "created_utc": "2026-12-02T10:53:41.761905+00:00",
+  "n_rows": 18,
+  "decisions": {
+    "ABSTENTION_QUALITE": 4,
+    "REVUE_M2_NON_VALIDEE": 4,
+    "REVUE_INCERTITUDE": 2,
+    "MAINTIEN_RELATIF_PROBABLE_6M": 7,
+    "RISQUE_ESSOUFFLEMENT_A_VERIFIER": 1
+  },
+  "n_warnings": 6,
+  "n_rows_with_warnings": 4,
+  "source_hashes": {
+    "payload_v3": "4e7af797a20dd170920f25f056b68eba1c2c6b6efc809e6dcec6140ca90a1d97",
+    "run_manifest_v3": "b48e43f4189603a73752af9f17c61d0b668ec0a86ec2e5f1cf839a023a057942",
+    "gt150": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+    "v2_payload": "04937d3db2ab61929a2813c547b796b58e93d41872a35592a396b7da34b18410",
+    "v3_model": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9"
+  },
+  "test_opened": false,
+  "no_refit": true,
+  "commercial_decision_human_only": true,
+  "ready_for_independent_final_test": false,
+  "blocking_items": [
+    "Formal frozen scope/model/decision rules and expert approval",
+    "Prospective Google Trends normalization / as-of export limitation",
+    "Independent TEST23 evaluation not yet performed",
+    "Documentary RAG retrieval and citation verification not yet implemented"
+  ]
+}

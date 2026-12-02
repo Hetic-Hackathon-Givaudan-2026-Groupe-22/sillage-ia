@@ -1,0 +1,92 @@
+{
+  "schema_version": "sillage_m3_test23_preregistration_v1",
+  "freeze_date": "2026-12-02",
+  "scope": "M3 forecasts V1 + persistence V3, secondary V2, no M2 historical input",
+  "dataset_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+  "index_sha256": "4c4145f04b22d9fb24b9f94e1df00ba85835c92105d023c5fc4095b174deb718",
+  "splits_topic_counts": {
+    "TRAIN_UNLABELED": 94,
+    "VALIDATION_HISTORICAL_LABELS": 30,
+    "TEST_UNLABELED": 23
+  },
+  "test_expected_series": 107,
+  "test_expected_rows_by_horizon": {
+    "1": 1177,
+    "3": 963,
+    "6": 642
+  },
+  "history_months": 24,
+  "test_asof_first": "2025-11",
+  "test_observations_end": "2026-10",
+  "horizons_months": [
+    1,
+    3,
+    6
+  ],
+  "outcome_persistence": {
+    "horizon_months": 6,
+    "relative_threshold": "max(5, 0.8*median(last_3_observed_months))",
+    "positive_condition": "at_least_4_of_next_6_months_at_or_above_threshold AND at_least_1_of_last_2_at_or_above_threshold",
+    "quality_gate": "median_last_6_months>=5 AND count(last_12_months_index>=3)>=4"
+  },
+  "v1": {
+    "model_sha256": "bd9a366d7c7d7019b5d0ee25ba5e7071c0cddb649badc20684b9efd03e4bcf62",
+    "baseline_by_horizon": {
+      "1": "last_observed_value",
+      "3": "mean_last_3",
+      "6": "same_month_previous_year"
+    }
+  },
+  "v2_secondary": {
+    "cnn_sha256": "d4e635542997ed62359f230e7777f55ff4f5510a374b91bd42f99e93f5d2d721",
+    "logistic_json_sha256": "df6477f61d1773105c37074fc1c4d5d9f5f829bfde4a0ce2fa6bda0c",
+    "consensus_low": 0.35,
+    "consensus_high": 0.65
+  },
+  "v3_primary": {
+    "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+    "score_interpretation": "not_calibrated",
+    "thresholds": "read_exact_values_from_sha256_verified_pretrained_artifact; no retuning"
+  },
+  "primary_metrics": {
+    "numeric": [
+      "MAE_V1_vs_baseline_by_horizon",
+      "RMSE_by_horizon",
+      "MAE_by_country"
+    ],
+    "classification": [
+      "AUC_quality_eligible",
+      "balanced_accuracy_quality_eligible_at_0.5_diagnostic",
+      "coverage_quality_eligible",
+      "accuracy_accepted",
+      "balanced_accuracy_accepted",
+      "precision_persistence_accepted",
+      "precision_fade_accepted",
+      "recall_fade_among_eligible",
+      "confusion_matrix_accepted",
+      "abstention_quality",
+      "review_uncertainty"
+    ],
+    "uncertainty": "concept_cluster_bootstrap_95pct_descriptive"
+  },
+  "exploratory_criteria_NOT_business_certification": {
+    "minimum_horizons_MAE_V1_better_than_baseline": 2,
+    "minimum_coverage_quality_eligible": 0.4,
+    "minimum_accepted_balanced_accuracy_if_two_classes": 0.8,
+    "minimum_precision_persistence_when_issued": 0.9,
+    "minimum_precision_fade_when_issued": 0.8
+  },
+  "limitations": [
+    "GT150 historical points are retrospectively normalized and not real as-of snapshots",
+    "Outcomes are quantitative Google search persistence proxies and are not business labels",
+    "Repeated windows and country series are not independent; report concept-cluster intervals",
+    "The frozen historical M2 V4.3 outputs are NOT used as TEST23 as-of features because that would leak future information",
+    "The 23 test topics remain untouched until the explicitly authorized final run",
+    "The test may be consumed only once; never retune/retest on the same held-out topics"
+  ],
+  "m2_context_not_tested_as_historical_feature": {
+    "v43_frozen_model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04",
+    "reason": "Frozen October 2026 M2 outputs must not be used as if available in 2025-2026 historical prediction dates",
+    "evaluation": "M2->RAG operational gates are separate from numerical independent M3 TEST23"
+  }
+}

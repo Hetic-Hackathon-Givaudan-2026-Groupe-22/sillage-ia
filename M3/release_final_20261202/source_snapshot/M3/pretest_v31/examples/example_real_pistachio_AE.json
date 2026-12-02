@@ -1,0 +1,116 @@
+{
+  "schema_version": "sillage_agent_m3_persistence_v2_20261202",
+  "topic_id": "pistachio",
+  "country_iso2": "AE",
+  "as_of_month": "2026-10",
+  "forecast_target": "relative_google_search_interest_not_sales",
+  "decision_6_months": "ESSOUFFLEMENT_PROBABLE",
+  "decision_is_business_certified": false,
+  "score_consensus_not_calibrated": 0.1316,
+  "score_cnn_not_calibrated": 0.2617,
+  "score_logistic_not_calibrated": 0.0016,
+  "threshold_reference_index": 38.4,
+  "predicted_duration_months_censored_at_6": 6,
+  "predicted_six_month_rule_by_trajectory": true,
+  "forecasts_main_v1": {
+    "M_plus_1": {
+      "month": "2026-11",
+      "index": 34.6
+    },
+    "M_plus_3": {
+      "month": "2027-01",
+      "index": 40.32
+    },
+    "M_plus_6": {
+      "month": "2027-04",
+      "index": 32.31
+    }
+  },
+  "trajectory_exploratory_v2": [
+    {
+      "horizon_months": 1,
+      "month": "2026-11",
+      "index": 46.2
+    },
+    {
+      "horizon_months": 2,
+      "month": "2026-12",
+      "index": 43.98
+    },
+    {
+      "horizon_months": 3,
+      "month": "2027-01",
+      "index": 41.52
+    },
+    {
+      "horizon_months": 4,
+      "month": "2027-02",
+      "index": 39.89
+    },
+    {
+      "horizon_months": 5,
+      "month": "2027-03",
+      "index": 38.84
+    },
+    {
+      "horizon_months": 6,
+      "month": "2027-04",
+      "index": 38.93
+    }
+  ],
+  "m1_context": {
+    "last_detection_date": "2026-02-01",
+    "historical_detection_only": true
+  },
+  "m2_context": {
+    "classification_global": "tendance",
+    "operational_gate": "CLASSIFICATION_EXPLOITABLE_SOUS_RESERVE_VALIDATION_METIER",
+    "m2_as_of_month": "2026-10",
+    "model_sha256": "5332338396a67789fabc31125d547060b19f403976eb40aae96f277f85653f04"
+  },
+  "evidence": [
+    {
+      "dataset": "GT150",
+      "metric": "relative_search_interest_index_0_100",
+      "source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=AE&q=%D9%81%D8%B3%D8%AA%D9%82%20%D8%AD%D9%84%D8%A8%D9%8A",
+      "normalization_scope_id": "gt_pistachio_AE_20261112_001",
+      "last_observed_month": "2026-10",
+      "last_observed_index": 48.0,
+      "median_last_3m_index": 48.0,
+      "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13"
+    }
+  ],
+  "rag_factual_summary_fr": "Risque d’essoufflement du signal de recherche sur six mois, sans garantie.",
+  "rag_recommendation_policy": "Never claim business durability, causation, sales or citations beyond these exact observed datasets. No factual claim about news or products without retrieved evidence.",
+  "restrictions": [
+    "Uncalibrated model scores, not confidence percentages",
+    "GT150 normalization is retrospective",
+    "Duration right-censored at 6 months",
+    "V2 performance selected on development validation, not independent TEST",
+    "M2 classifies the global concept, M3 forecast is market-specific",
+    "No real labels of commercial market durability"
+  ],
+  "m3_persistence_v3": {
+    "schema_version": "sillage_m3_v3_persistence_supplement_v1",
+    "decision_6m_raw_statistical_model": "REVUE_INCERTITUDE",
+    "decision_agent_secure": "REVUE_INCERTITUDE",
+    "score_not_calibrated": 0.523527,
+    "quality_gate_24_months": true,
+    "observation_latest_month": "2026-10",
+    "model_sha256": "fd195c540c5f88b601f6e1989f141fb046b6952ba7f04eae9113a1de5e4dbdd9",
+    "source_gt_sha256": "c52ad6010a4854543a217005af00c1e66829b7e5e776245da76e1fa97d751c13",
+    "evidence_normalization_scope": "gt_pistachio_AE_20261112_001",
+    "evidence_source_url": "https://trends.google.com/trends/explore?date=2019-01-01%202026-10-31&geo=AE&q=%D9%81%D8%B3%D8%AA%D9%82%20%D8%AD%D9%84%D8%A8%D9%8A",
+    "rag_sentence_fr": "Informations insuffisamment discriminantes : conclusion suspendue.",
+    "horizon_months": 6,
+    "duration_exact_months_known": false,
+    "confidence_calibrated": false,
+    "requires_independent_validation": true,
+    "cannot_claim": [
+      "sales",
+      "commercial_success",
+      "causal_propagation",
+      "trend_duration_beyond_6_months"
+    ]
+  }
+}
