@@ -1,0 +1,24 @@
+TITRE
+feat(agent1): livraison complete M1-M2-M3, routeur FastAPI unique et documentation deploiement
+
+DESCRIPTION
+## Objectif
+Livrer l'Agent 1 SILLAGE intégrant les sorties M1, l'inférence M2 V4.3 gelée et les prévisions M3 V1/V2/V3.1 sous forme d'un APIRouter montable dans l'unique FastAPI de l'équipe.
+
+## Contenu
+- Orchestration depuis les événements M1 authentiques, avec contrôle du synthétique et de l'as-of.
+- Chargement contrôlé (SHA-256) des modèles M2/M3 existants, sans nouveau fit.
+- Démo séparée des 18 cas réels et endpoint d'inférence dynamique /run.
+- Contrats HTTP/OpenAPI, documentation de passation, Dockerfile, Compose, configuration et tests.
+- Rapport PDF universitaire + source LaTeX.
+
+## Résultats/limites
+TEST23 M3 exécuté une fois ; 4/5 objectifs atteints. Prévision des maintiens V3 : 93,6 % des décisions acceptées correctes ; alertes d'essoufflement : 63,8 %, toujours soumises à revue humaine. Pas de probabilité de confiance calibrée ni de prévision de ventes.
+
+## Recette de déploiement
+Tests automatisés validés. Preflight --strict et test /run avec le M2 .joblib gelé et GT150 complet sont obligatoires sur le poste technique : ces deux artefacts ne font pas partie de cette livraison Git, pour préserver leur provenance.
+
+## Intégration API centrale
+`from agent1_release.router import router as agent1_router`
+`app.include_router(agent1_router)`
+Les agents 2 et 3 restent des routeurs de l'API centrale.

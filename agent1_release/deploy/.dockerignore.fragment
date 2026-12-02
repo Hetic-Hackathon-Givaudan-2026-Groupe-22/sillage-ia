@@ -1,0 +1,12 @@
+# Add to repo root .dockerignore, if one is in use:
+**/__pycache__/
+**/.pytest_cache/
+**/runs/
+**/.env
+**/.env.*
+**/*.log
+M2/data/collecte_gt150/
+M3/release_final_20261202/outputs_test23/
+M3/release_final_20261202/data_train_validation/
+**/local_data/
+**/local_secrets/
